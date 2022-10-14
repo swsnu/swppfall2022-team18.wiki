@@ -18,7 +18,7 @@ Men’s grooming has become a huge global trend and getting more and more demand
 
 ## User Stories
 
-**### User Story #1**
+### **User Story #1**
 - Feature 
   - Provides information on closets, today’s outfit, popular outfit on the ‘Home page’
 precondition
