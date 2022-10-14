@@ -3,17 +3,17 @@ Requirements and Specification Document
 
 10/14/2022, version 1.0
 
-# Document Revision History
+###  Document Revision History
 - **Rev. 1.0** 2022-10-14 - initial version
 
-# Project Abstract
+### Project Abstract
 
-# Customer
+### Customer
 
-# Competitive Landscape
+### Competitive Landscape
 
-# User Stories
+### User Stories
 
-# For Future Iterations
+### For Future Iterations
 
 # User Interface Requirements
