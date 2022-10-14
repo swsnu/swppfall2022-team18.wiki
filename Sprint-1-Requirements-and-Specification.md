@@ -20,9 +20,6 @@ Men’s grooming has become a huge global trend and getting more and more demand
 
 ## For Future Iterations
 - User should be able to record the worn clothes, and our recommended system should consider this user’s wearing record.
-
-example user story : 
-
 - When a user adds new clothes to the user’s closet, the labels of the clothes should be recommended by the ML image classifier.
 - In the Home page, user can see more recommended ‘Today’s outfit’.
 
