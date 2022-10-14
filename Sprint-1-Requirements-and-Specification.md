@@ -7,6 +7,11 @@ Requirements and Specification Document
 - **Rev. 1.0** 2022-10-14 - initial version
 
 ## Project Abstract
+Recommend Your Outfit(oOo) is a service that analyzes what clothes you have and recommend possible outfits & fashion you can create. Unlike other online fashion services we focus not on clothes itself but on ourselves who actually wear the cloth, and try to help them get to know about current fashion trends and styles more easily.
+
+Our service tries to help people follow fashion trends more easily and get to know about what would fit best. We provide services based on your style and what clothes you have, and recommend the best clothes that match your style or you want to wear. We see this as a great chance for people who are new to fashion, especially men in their early 20-30s.
+
+To implement this into our actual service, we have several key features our service provides. We provide a closet feature where users can take photos and upload their clothes to our service. Based on the clothes, we recommend the best fit according to outfits from online shopping malls and snaps. We’re also going to provide purchase links to actually buy that clothes in your recommendation.
 
 ## Customer
 
@@ -15,6 +20,21 @@ Our service’s target customer is Korean men in their 20-30s, especially who ar
 Men’s grooming has become a huge global trend and getting more and more demand. Resources that help men’s grooming are still just in the beginning. Youtube stylists for men are getting more and more popular among young men in their early 20s, which shows their growing interests in their fashion styles - please find below for the specific market landscape and growing trend of market size of the online fashion industry.
 
 ## Competitive Landscape
+The fashion industry - especially online fashion markets - is growing rapidly. About 50 trillion won has been transacted in online shopping for fashion in 2021, showing 9.2% growth from 2020 according to Statistics Korea. This also makes up 25.8% of the total online shopping transaction amount in 2021.
+<img width="631" alt="Screen Shot 2022-10-15 at 2 32 57 AM" src="https://user-images.githubusercontent.com/47125722/195907348-28444737-a560-47d6-879f-27aab1207ab8.png">
+
+Below(Figure 2) is the landscape of the fashion-tech industry in Korea, where we can see most of the services are B2C, and online commerce platforms contain the most well-known services such as ‘Musinsa’, ‘Zigzag’, and ‘Ably’. The market size of these online commerce platforms reached 22.8 trillion won in 2021 which is over 30% of the market size of the fashion industry that contains both online and offline, according to the research NH Investments (Figure 3).
+<img width="1022" alt="Screen Shot 2022-10-15 at 2 33 18 AM" src="https://user-images.githubusercontent.com/47125722/195907358-cffffdaf-65a9-4802-b2a9-60e49545d4a1.png">
+<img width="441" alt="Screen Shot 2022-10-15 at 2 33 31 AM" src="https://user-images.githubusercontent.com/47125722/195907371-23f1a0b1-63d6-4253-9447-bc2824f5e20a.png">
+
+We analyzed that one of the key success factors of these fashion commerce platforms is that these platforms provide various examples of trending outfits that customers can refer to when they purchase their clothes. We also analyzed that this phenomenon means people are getting more and more interested in how to dress up well, rather than just purchasing random clothes they need.
+Taking these into consideration, we thought changing the focus from the clothing itself to ourselves who dress up would make a new value. Below are the differences between our service to other existing fashion platforms.
+
+1) Our service recommends various styles based on clothing we already have in our closet. Many online platforms provide outfit examples people can refer to, but still, people don’t know well which style fits them best. This also helps people organize clothes they already have in their closets.
+
+2) Our service saves time to find items or styles that match the clothing they have. There is an overload of information that makes people spend more time searching for a new fashion trend as well as thinking of what to wear. By recommending outfits according to the cloth user selects, we can shorten this unnecessary time thinking of what to wear.
+
+3) Our service creates new fashion market segmentation - none of the above fashion industry landscapes matches our service. By having a feature that links users to online commerce platforms (where the market transaction size is largest among fashion segments) to buy new clothes they don’t have, our service can penetrate the value chain of the fashion industry.
 
 ## User Stories
 
