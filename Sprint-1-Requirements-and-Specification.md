@@ -19,8 +19,18 @@ Men’s grooming has become a huge global trend and getting more and more demand
 ## User Stories
 
 **1. story name**
-+ Feature name
-  + ㅇㄴㅁㄹ
+- Feature name
+  - name
+- Preconditions
+  - asdf
+- Triggers
+  - None
+- Scenario
+  - asdf
+- Exceptions
+  - None
+- Acceptance tests
+  - asdf
 
 ## For Future Iterations
 - User should be able to record the worn clothes, and our recommended system should consider this user’s wearing record.
