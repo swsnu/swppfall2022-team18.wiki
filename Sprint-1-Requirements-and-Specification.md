@@ -45,21 +45,28 @@ precondition
 
 ### SignIn
 ![SignInPage](https://user-images.githubusercontent.com/84242692/195880806-053255b1-8107-4f83-9dff-96403d7bd993.png)
+* This page appears when users first visit the web. Through this page, users can sign up and log in.
 
 ### SignUp
 ![SignUpPage](https://user-images.githubusercontent.com/84242692/195880834-3f95bb09-b8fa-4105-9069-28d3162d346a.png)
+* Through this page, users can sign up for membership.
 
 ### Home
 ![HomePage](https://user-images.githubusercontent.com/84242692/195880876-d237954a-0bf0-4bf9-895c-de123a401788.png)
+* Users can briefly see their own closet, recommended coordination, and popular coordination, and access `Outfit Page`, `OutfitDetail Page`,  `Closet Page`.
 
 ### Closet
-![ClosetPage](https://user-images.githubusercontent.com/84242692/195880908-5df94114-dcf8-4bb7-b338-ba43e5926016.png)
+![ClosetPage](https://user-images.githubusercontent.com/84242692/195890625-ba66ff46-6cd9-4820-a51b-0cc612055ca9.png)
+* Users can register/delete their own clothes and view registered clothes information. Also, users can receive recommendations for coordination based on the selected clothes.
 
 ### OutfitDetail
 ![OutfitDetailPage](https://user-images.githubusercontent.com/84242692/195880921-2bf33f99-d06f-4a94-883b-31b005cd87fa.png)
+* Users can access this page through coordination photos and view coordination and clothing details.
 
 ### Outfit
 ![OutfitPage](https://user-images.githubusercontent.com/84242692/195880933-7b657cb7-b50a-44f6-a3a2-3331c6410f03.png)
+* Users can see a coordinate that fits the filter they choose among the coordination data.
 
 ### Setting
 ![SettingPage](https://user-images.githubusercontent.com/84242692/195880939-b8da0a2a-793e-4e5b-b0e3-a0e9e23b894e.png)
+* Users can modify their information.
