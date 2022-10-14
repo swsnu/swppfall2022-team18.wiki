@@ -3,17 +3,21 @@ Requirements and Specification Document
 
 10/14/2022, version 1.0
 
-###  Document Revision History
+##  Document Revision History
 - **Rev. 1.0** 2022-10-14 - initial version
 
-### Project Abstract
+## Project Abstract
 
-### Customer
+## Customer
 
-### Competitive Landscape
+Our service’s target customer is Korean men in their 20-30s, especially who are beginners to fashion, and having trouble following rapidly changing fashion trends.
 
-### User Stories
+Men’s grooming has become a huge global trend and getting more and more demand. Resources that help men’s grooming are still just in the beginning. Youtube stylists for men are getting more and more popular among young men in their early 20s, which shows their growing interests in their fashion styles - please find below for the specific market landscape and growing trend of market size of the online fashion industry.
 
-### For Future Iterations
+## Competitive Landscape
 
-### User Interface Requirements
+## User Stories
+
+## For Future Iterations
+
+## User Interface Requirements
