@@ -68,5 +68,5 @@ precondition
 * Users can see a coordinate that fits the filter they choose among the coordination data.
 
 ### Setting
-![SettingPage](https://user-images.githubusercontent.com/84242692/195880939-b8da0a2a-793e-4e5b-b0e3-a0e9e23b894e.png)
+![SettingPage](https://user-images.githubusercontent.com/84242692/195894100-811f5f74-4456-4e03-a5c3-ae702ebe364d.png)
 * Users can modify their information.
