@@ -91,6 +91,170 @@ Taking these into consideration, we thought changing the focus from the clothing
   - When the user clicks on the “추가하기” button
   - Then the user should be on the 'Closet page',  the screen be disappeared, and the cloth which the user added is displayed
 
+### **User Story #4 (sprint 3)**
+- Feature 
+  - Pop-up window that contains detailed information about the clothes user choose
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the 'Closet page'
+- Triggers
+  - click one of the clothes' images on 'Closet page'
+- Scenario
+  - The user wants to see detailed information about one of the user's clothes
+  - The user clicks one of the clothes' images in the list
+  - Detail information page of that clothes pop up
+  - There will be labels of clothes and a button "코디 추천 받기"
+- Exceptions
+  - None
+- Acceptance tests
+  - Given the user is on the "Closet" page
+  - When the user clicks an image of clothes
+  - Then the user can see the pop-up screen
+  - And user can see labels of selected clothes
+  - And user can see the button “코디 추천 받기”
+
+### **User Story #5 (sprint 2)**
+- Feature 
+  - Get recommendations of outfit for selected clothes
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the clothes' detail popup page
+- Triggers
+  - clicks the button "코디 추천 받기" in the 'clothes' detail popup page'
+- Scenario
+  - The user wants to be recommended an outfit containing one of the user's clothes
+  - If the user clicks the button "코디 추천 받기", the user moves to the 'Outfit page'
+  - In the 'Outfit page', the filter is set to show only outfits that are included in selected clothes
+- Exceptions
+  - None
+- Acceptance tests
+  - Given user is in  the clothes detail popup page
+  - And user can see the button “코디 추천 받기”
+  - Then the user clicks the button "코디 추천 받기"
+  - Then user moves to the "Outfit page"
+  - And the filter is set to check selected clothes
+
+### **User Story #6 (sprint 2)**
+- Feature 
+  - Show a list of outfits on the 'Outfit page'
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the 'Outfit page'
+- Triggers
+  - None
+- Scenario
+  - 'Outfit page' displays the list of outfits sorted by popularity
+- Exceptions
+  - None
+- Acceptance tests
+  - Given the user is on the 'Outfit page'
+  - Then the user can see the list of images of outfits sorted by popularity
+
+### **User Story #7 (sprint 3)**
+- Feature 
+  - Filtering for the outfits you want to see on the ‘Outfit page’ Outfit 
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the 'Outfit page'
+- Triggers
+  - None
+- Scenario
+  -  User can set a filter to make the 'Outfit page' shows only outfits that the user wants to see
+- Exceptions
+  - None
+- Acceptance tests
+  - Given the user is on the 'Outfit page'
+  - Then the user can see the list of images of outfits sorted by popularity
+  - And user can see the filter
+  - When the user sets the filter
+  - Then user can see a different list of images of outfits filtered by the user's setting
+
+### **User Story #8 (sprint 3)**
+- Feature 
+  - Show detailed information about the outfit
+- Preconditions
+  - The user has to be a registered user and logged in
+- Triggers
+  - click one of the buttons that make the user move to the 'Outfit detail page'
+- Scenario
+  - The user wants to see detailed information about the outfit
+  - User clicks the image of the outfit on any pages
+  - The user moves to the "Outfit detail page"
+  - The outfit detail page shows outfit example pictures, an explanation of outfits, list of clothes that are included in the outfit
+- Exceptions
+  - None
+- Acceptance tests
+  - When the user clicks one of the outfit images
+  - Then user moves to the "Outfit detail" page
+  - And user can see outfit example pictures, an explanation of outfits, list of clothes that are included in the outfit
+
+### **User Story #10 (sprint 3)**
+- Feature 
+  - Provide information for each clothes included in the outfit
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the 'Outfit detail page'
+- Triggers
+  - Click the one of the images of clothes in the list in '0utfit detail page'
+- Scenario
+  - The user wants to see detailed information about clothes that are included in the outfit
+  - The user clicks images of clothes in the list 
+  - 'Clothes detail popup' page comes out
+- Exceptions
+  - None
+- Acceptance tests
+  - Given the user is on the "Outfit detail" page
+  - And user can see a list of clothes and label information
+  - When the user clicks one of the clothes in the list
+  - Then 'clothes detail popup' shows
+
+### **User Story #11 (sprint 3)**
+- Feature 
+  - Provide a purchase link if the user doesn't have the clothes
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the "Outfit detail" page
+  - The user has to be in the clothes detail popup
+  - The user doesn't have the clothes that have the same label as the clothes detail popup's clothes
+- Triggers
+  - Click the one of the images of clothes in the list in '0utfit detail page'
+- Scenario
+  - The user wants to see the purchase link of clothes included in the outfit that the user doesn't have 
+  - The user clicks images of clothes in the list 
+  - The clothes detail popup page comes out
+  - There is a clothes example image, label information, and purchase link
+- Exceptions
+  - If user has the clothes that have the same label as the clothes detail popup's clothes, different popup page should come out.
+- Acceptance tests
+  - Given the user is on the "Outfit detail" page
+  - And user can see a list of clothes and label information
+  - When the user clicks one of the clothes in the list
+  - Then clothes detail popup shows
+  - And user can see the clothes' example image, label information, and purchase link
+
+### **User Story #12 (sprint 3)**
+- Feature 
+  - Show user's clothes if the user has that clothes
+- Preconditions
+  - The user has to be a registered user and logged in
+  - The user has to be on the "Outfit detail" page
+  - The user has to be in the clothes detail popup
+  - The user has the clothes that have the same label as the clothes detail popup's clothes
+- Triggers
+  - Click the one of the images of clothes in the list in '0utfit detail page'
+- Scenario
+  - The user wants to compare his clothes with an example image that is included in the outfit
+  - The user clicks images of clothes in the list 
+  - clothes detail popup page comes out
+  - There are clothes' example image, label information, and image of user's image whose label is the same as chosen clothes
+- Exceptions
+  - If user doesn't have the clothes that have the same label as the clothes detail popup's clothes, different popup page should come out.
+- Acceptance tests
+  - Given the user is on the "Outfit detail" page
+  - And user can see a list of clothes and label information
+  - When the user clicks one of the clothes in the list
+  - Then clothes detail popup shows
+  - And user can see the clothes' example image, label information, and image of the user's image whose label is the same as chosen clothes
 
 
 ## For Future Iterations
