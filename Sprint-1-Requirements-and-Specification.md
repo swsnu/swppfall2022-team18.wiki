@@ -188,7 +188,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - Then user moves to the "Outfit detail" page
   - And user can see outfit example pictures, an explanation of outfits, list of clothes that are included in the outfit
 
-### **User Story #10 (sprint 3)**
+### **User Story #9 (sprint 3)**
 - Feature 
   - User can see the information for each clothes included in the outfit by popup page
 - Preconditions
@@ -208,7 +208,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - When the user clicks one of the clothes in the list
   - Then 'clothes detail popup' shows
 
-### **User Story #11 (sprint 3)**
+### **User Story #10 (sprint 3)**
 - Feature 
   - User can use the purchase link if the user doesn't have the clothes
 - Preconditions
@@ -232,7 +232,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - Then clothes detail popup shows
   - And user can see the clothes' example image, label information, and purchase link
 
-### **User Story #12 (sprint 3)**
+### **User Story #11 (sprint 3)**
 - Feature 
   - User can compare user's clothes with example image of clothes that are included in the outfit
 - Preconditions
