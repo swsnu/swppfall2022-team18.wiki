@@ -40,7 +40,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #1 (sprint 2)**
 - Feature 
-  - Provides information on closets, today’s outfit, popular outfit on the ‘Home page’
+  - User can see user closet's preview, today’s outfit, popular outfit on the ‘Home page’
 - Preconditions
   - The user has to be a registered user and logged in
 - Triggers
@@ -55,7 +55,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #2 (sprint 2)**
 - Feature 
-  - Provides a list of the user's clothes on the 'Closet page'
+  - User can see the list of the user's clothes on the 'Closet page'
 - Preconditions
   - The user has to be a registered user and logged in
 - Triggers
@@ -72,7 +72,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #3 (sprint 2)**
 - Feature 
-  - Upload pictures of your clothes in the ‘Closet page’
+  - User can upload pictures of your clothes in the ‘Closet page’
 - Preconditions
   - The user has to be a registered user and logged in
 - Triggers
@@ -93,7 +93,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #4 (sprint 3)**
 - Feature 
-  - Pop-up window that contains detailed information about the clothes user choose
+  - User can see detailed information about the clothes user choose by Pop-up window
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the 'Closet page'
@@ -115,7 +115,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #5 (sprint 2)**
 - Feature 
-  - Get recommendations of outfit for selected clothes
+  - User can get recommendations of outfit for selected clothes
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the clothes' detail popup page
@@ -136,7 +136,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #6 (sprint 2)**
 - Feature 
-  - Show a list of outfits on the 'Outfit page'
+  - User can see the list of outfits on the 'Outfit page'
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the 'Outfit page'
@@ -152,7 +152,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #7 (sprint 3)**
 - Feature 
-  - Filtering for the outfits you want to see on the ‘Outfit page’ Outfit 
+  - User can filter the outfits user want to see on the ‘Outfit page’ 
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the 'Outfit page'
@@ -171,7 +171,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #8 (sprint 3)**
 - Feature 
-  - Show detailed information about the outfit
+  - User can see detailed information about the outfit
 - Preconditions
   - The user has to be a registered user and logged in
 - Triggers
@@ -190,7 +190,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #10 (sprint 3)**
 - Feature 
-  - Provide information for each clothes included in the outfit
+  - User can see the information for each clothes included in the outfit by popup page
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the 'Outfit detail page'
@@ -210,7 +210,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #11 (sprint 3)**
 - Feature 
-  - Provide a purchase link if the user doesn't have the clothes
+  - User can use the purchase link if the user doesn't have the clothes
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the "Outfit detail" page
@@ -234,7 +234,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ### **User Story #12 (sprint 3)**
 - Feature 
-  - Show user's clothes if the user has that clothes
+  - User can compare user's clothes with example image of clothes that are included in the outfit
 - Preconditions
   - The user has to be a registered user and logged in
   - The user has to be on the "Outfit detail" page
