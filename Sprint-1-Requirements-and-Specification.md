@@ -38,20 +38,60 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ## User Stories
 
-### **User Story #1**
+### **User Story #1 (sprint 2)**
 - Feature 
   - Provides information on closets, today’s outfit, popular outfit on the ‘Home page’
-precondition
 - Preconditions
-  - asdf
+  - The user has to be a registered user and logged in
 - Triggers
   - None
 - Scenario
-  - asdf
+  - Home page displays user's closet preview tab, "today's outfit" tab, and "popular outfit" tab
 - Exceptions
   - None
 - Acceptance tests
-  - asdf
+  - When the user is on the ‘Home page’
+  - Then the user can see the user's closet preview tab, "today's outfit" tab, and "popular outfit" tab
+
+### **User Story #2 (sprint 2)**
+- Feature 
+  - Provides a list of the user's clothes on the 'Closet page'
+- Preconditions
+  - The user has to be a registered user and logged in
+- Triggers
+  - None
+- Scenario
+  - 'Closet page' displays the list of clothes that the user puts in
+- Exceptions
+  - None
+- Acceptance tests
+  - Given the user is on the 'Home page'
+  - When the user clicks "더 보기" button in the closet preview tab
+  - Then the user moves to the ‘Closet page’
+  - And user can see the list of clothes that the user puts in
+
+### **User Story #3 (sprint 2)**
+- Feature 
+  - Upload pictures of your clothes in the ‘Closet page’
+- Preconditions
+  - The user has to be a registered user and logged in
+- Triggers
+  -  click the "추가" button on the 'Closet page'
+- Scenario
+  - In the 'Closet page', the user clicks the "추가" button
+  - some screen pop up, which displays space for the image which will be uploaded, space for labels(clothes type..etc), and the "추가하기" button 
+  - The user puts the image, and labels and clicks on the "추가하기" button
+- Exceptions
+  - The image is not uploaded
+  - Label is empty
+- Acceptance tests
+  - When the user clicks the "추가" button
+  - Then the user can see the pop-up screen
+  - Given the user has filled out all the fields to add their cloth
+  - When the user clicks on the “추가하기” button
+  - Then the user should be on the 'Closet page',  the screen be disappeared, and the cloth which the user added is displayed
+
+
 
 ## For Future Iterations
 - User should be able to record the worn clothes, and our recommended system should consider this user’s wearing record.
