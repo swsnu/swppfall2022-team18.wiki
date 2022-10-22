@@ -31,9 +31,9 @@ Design and Planning Document
 ### Frontend Design
 #### Container
 * Closet
-  * Title
+  * ₩Title₩
     * Text data that shows user entered closet page
-  * Image
+  * ₩Image₩
     * Cloth images that user added
   * Label
     * Cloth labels
