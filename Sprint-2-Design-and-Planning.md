@@ -290,3 +290,10 @@ Design and Planning Document
 |outfit/:id|get outfit image and detail user clicked||||
 |outfit/:id/cloth/:id|get data of clothes in outfit user clicked||||
 ||||||
+
+#### User
+|API|GET|POST|PUT|DELETE|
+|------|------|------|------|------|
+|user/|get user list||||
+|user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
+||||||
