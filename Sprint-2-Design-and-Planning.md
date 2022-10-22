@@ -60,6 +60,29 @@ Design and Planning Document
 - By clicking 'Purchase Link' button
   - move to Shopping mall page outside
 
+**8. Login Page (`/login`)**
+  * User can log in and access `Sign Up` Page (`/signup`).
+  * By clicking `Sign Up` button, user can access `Sign Up` Page (`/signup`).
+  * When the user enters the ID and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
+  * When the user enters the ID and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
+  * If there is no user whose ID and password match, the letter "ID or password does not match" appears under the password input area.
+
+**9. SignUp Page (`/signup`)**
+  * If the user enters ID, password, and password confirmation and presses `Sign Up` button, you can sign up.
+  * If the ID already exists, the letter "The ID already exists" appears under the PW confirmation area, and the user cannot sign up.
+  * If the PW input and PW confirmation input are not the same, the letter 'Password does not match' appears at the bottom of the PW confirmation area and cannot sign up.
+  * If the subscription is successful, the user is moved to `Login` page (`/login`) with a pop-up stating that the subscription was successful.
+
+**10. Home Page (`/home`)**
+  * There is a closet preview window, and the user can see three photos of clothes the user have registered in the closet.
+  * The user can access `Closet` page (`/closet`) by pressing `More` button in the closet preview window.
+  * In today's coordination window, the user can see a picture of coordination and coordination information.
+  * The user can see photos of popular coordinators and information on coordinators in the Popular Coordinators window.
+  * Tap the popular coordinator picture to go to `Outfit Detail` Page (`/outfit/:id`).
+  * Press `More` button in the Popular Coordinator window to go to `Outfit` Page (`/outfit`).
+  * Press `My information` button to go to `Setting` page (`/setting`).
+  * Press `Logout` button to go to `Login` page (`/login`) and logout.
+
 ### Frontend Design
 #### Container
 * Closet
