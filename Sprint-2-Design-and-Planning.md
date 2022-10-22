@@ -249,6 +249,12 @@ Design and Planning Document
   * `clickOutfitImgBtnHandler()`
     - This method will be called when the user clicks the Outfit Image.
     - navigate to `Outfit Detail` Page (`/outfit/:id`).
+  * `clickLogoutBtnHandler()`
+    - This method will be called when the user clicks the `Logout` button.
+    - navigate to `Login` Page (`/login`).
+  * `clickSettingBtnHandler()`
+    - This method will be called when the user clicks the `My Setting` button.
+    - navigate to `Setting` Page (`/setting`).
 
 
 #### Component
