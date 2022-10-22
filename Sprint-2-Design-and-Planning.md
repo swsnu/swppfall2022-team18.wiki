@@ -178,10 +178,22 @@ Design and Planning Document
 
 
 ### Backend Design
+
+####Closet
+
 |API|GET|POST|PUT|DELETE|
 |------|------|------|------|------|
 |closet/|Get clothes list user uploaded||||
 |closet/add||Add new cloth|||
 |closet/:id|Get cloth image and detail user clicked|||Delete cloth user chose|
 |closet/:id/delete||||Delete cloth user chose?|
+||||||
+
+#### Outfit
+|API|GET|POST|PUT|DELETE|
+|------|------|------|------|------|
+|outfit/|get outfit list||||
+|outfit/filter|||||
+|outfit/:id|get outfit image and detail user clicked||||
+|outfit/:id/cloth/:id|||||
 ||||||
