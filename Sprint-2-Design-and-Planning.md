@@ -37,7 +37,7 @@ Design and Planning Document
 - By clicking the image of outfit in list
   - move to 6. Outfit Detail page
 - By clicking 'Filter' button
-  - move to 5. Outfit Filter Setting Page
+  - move to 5. Outfit Filter Setting Pop-up Page
   
 **5. Outfit Filter Setting Pop-up Page(`/outfit/filter`)**
 - Display all the checklist of filter
@@ -50,9 +50,9 @@ Design and Planning Document
 **6. Outfit Detail Page (`/outfit/:id`)**
 - Display detail information of selected outfit and the list of clothes that are included in outfit
 - By clicking image of clothes
-  - Move to 7. Outfit Clothes Page
+  - Move to 7. Outfit Clothes Pop-up Page
 
-**7. Outfit clothes Page (`/outfit/:id/clothes/:id`)**
+**7. Outfit clothes Pop-up Page (`/outfit/:id/cloth/:id`)**
 - Display detail information of selected clothes
 - By clicking 'Close 'button'-> pop-up window is closed.
 - If user have clothes with same label, display user's clothes
@@ -107,7 +107,7 @@ Design and Planning Document
   - `clickFilerHandler()`
     - This method will be called when the user clicks the `Filter` button
     - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
-  - 'clickOutfitDetailHandler()`
+  - `clickOutfitDetailHandler()`
     - This method will be called when the user clicks the image of the outfit
     - Move to Outfit Detail Page (`outfit/:id`)
 
