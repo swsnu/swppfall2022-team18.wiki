@@ -83,6 +83,12 @@ Design and Planning Document
   * Press `My information` button to go to `Setting` page (`/setting`).
   * Press `Logout` button to go to `Login` page (`/login`) and logout.
 
+**11. Setting Page (`/setting`)**
+  * The user can modify his/her names, emails, and passwords.
+  * When modifying a password, the password and password confirmation input values must be the same.
+  * The user can withdraw through `withdrawal` button.
+  * The modified information is saved through `save` button and moved to `Home` page (`/home`).
+
 ### Frontend Design
 #### Container
 * Closet
