@@ -86,8 +86,8 @@ Design and Planning Document
 **11. Setting Page (`/setting`)**
   * The user can modify his/her names, emails, and passwords.
   * When modifying a password, the password and password confirmation input values must be the same.
-  * The user can withdraw through `withdrawal` button.
-  * The modified information is saved through `save` button and moved to `Home` page (`/home`).
+  * The user can withdraw through `Withdrawal` button.
+  * The modified information is saved through `Save` button and moved to `Home` page (`/home`).
 
 ### Frontend Design
 #### Container
