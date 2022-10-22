@@ -32,6 +32,34 @@ Design and Planning Document
   * By clicking the ‘Delete’ button, user can delete the cloth he/she chose
   * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
 
+**4. Outfit Page (`/outfit`)**
+- Display all the outfits sorted by popularity
+- By clicking the image of outfit in list
+  - move to 6. Outfit Detail page
+- By clicking 'Filter' button
+  - move to 5. Outfit Filter Setting Page
+  
+**5. Outfit Filter Setting Pop-up Page(`/outfit/filter`)**
+- Display all the checklist of filter
+  - 'Including My clothes', 'Configurable by my Closet' button
+  - Clothes type list, Clothes Color list
+- If user check some of the filters and click 'Confirm' button
+  - pop-up window is closed, filter applied
+- By clicking 'Cancel' button -> pop-up window is closed
+
+**6. Outfit Detail Page (`/outfit/:id`)**
+- Display detail information of selected outfit and the list of clothes that are included in outfit
+- By clicking image of clothes
+  - Move to 7. Outfit Clothes Page
+
+**7. Outfit clothes Page (`/outfit/:id/clothes/:id`)**
+- Display detail information of selected clothes
+- By clicking 'Close 'button'-> pop-up window is closed.
+- If user have clothes with same label, display user's clothes
+- Is user don't have clothes with same label, display 'Purchase Link' Button
+- By clicking 'Purchase Link' button
+  - move to Shopping mall page outside
+
 ### Frontend Design
 #### Container
 * Closet
@@ -68,6 +96,9 @@ Design and Planning Document
   * `clickMoveToRecommendedStyleHandler()`
     * This method will be called when the user clicks the ‘Recommended Style’ button
     * Cloth Detail Pop-up Page (/closet/:id) will be closed and the user will be moved to Outfit Page
+
+- Outfit
+
 
 #### Component
 
