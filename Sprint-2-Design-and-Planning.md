@@ -100,10 +100,10 @@ Design and Planning Document
     * Cloth labels
   * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
-    * Add Cloth Pop-up Page (/closet/add) will pop up
+    * Add Cloth Pop-up Page (`/closet/add`) will pop up
   * `clickShowClothDetailHandler()`
     * This method will be called when the user clicks the photo of the cloth
-    * Cloth Detail Pop-up Page (/closet/:id) will pop up
+    * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
 * Add Cloth
   * `Image`
     * User can add cloth image
@@ -111,7 +111,7 @@ Design and Planning Document
     * If ML model can classify cloth label with reasonable accuracy, automatically labeled / else, user can input cloth labels
   * `clickAddClothHandler()`
     * This method will be called when the user clicks the ‘Add’ button
-    * Add Cloth Pop-up Page (/closet/add) will be closed and Closet Page will be refreshed
+    * Add Cloth Pop-up Page (`/closet/add`) will be closed and Closet Page will be refreshed
 * Cloth Detail
   * `Image`
     * Cloth images that user added
@@ -121,10 +121,10 @@ Design and Planning Document
     * ??
   * `clickDeleteClothHandler()`
     * This method will be called when the user clicks the ‘Delete’ button
-    * Cloth Detail Pop-up Page (/closet/:id) will be closed and Closet Page will be refreshed
+    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and Closet Page will be refreshed
   * `clickMoveToRecommendedStyleHandler()`
     * This method will be called when the user clicks the ‘Recommended Style’ button
-    * Cloth Detail Pop-up Page (/closet/:id) will be closed and the user will be moved to Outfit Page
+    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and the user will be moved to Outfit Page
 
 - OutfitList
   - `Title`
@@ -179,7 +179,7 @@ Design and Planning Document
 
 ### Backend Design
 
-####Closet
+#### Closet
 
 |API|GET|POST|PUT|DELETE|
 |------|------|------|------|------|
