@@ -31,36 +31,48 @@ Design and Planning Document
 ### Frontend Design
 #### Container
 * Closet
-  * ₩Title₩
+  * `Title`
     * Text data that shows user entered closet page
-  * ₩Image₩
+  * `Image`
     * Cloth images that user added
-  * Label
+  * `Label`
     * Cloth labels
-  * clickAddClothPopupHandler()
+  * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
     * Add Cloth Pop-up Page (/closet/add) will pop up
-  * clickShowClothDetailHandler()
+  * `clickShowClothDetailHandler()`
     * This method will be called when the user clicks the photo of the cloth
     * Cloth Detail Pop-up Page (/closet/:id) will pop up
 * Add Cloth
-  * Image
+  * `Image`
     * User can add cloth image
-  * Label
+  * `Label`
     * If ML model can classify cloth label with reasonable accuracy, automatically labeled / else, user can input cloth labels
-  * clickAddClothHandler()
+  * `clickAddClothHandler()`
     * This method will be called when the user clicks the ‘Add’ button
     * Add Cloth Pop-up Page (/closet/add) will be closed and Closet Page will be refreshed
 * Cloth Detail
-  * Image
+  * `Image`
     * Cloth images that user added
-  * Label
+  * `Label`
     * Cloth labels
-  * Detail
+  * `Detail`
     * ??
-  * clickDeleteClothHandler()
+  * `clickDeleteClothHandler()`
     * This method will be called when the user clicks the ‘Delete’ button
     * Cloth Detail Pop-up Page (/closet/:id) will be closed and Closet Page will be refreshed
-  * clickRecommendedStyleButton
+  * `clickMoveToRecommendedStyleHandler()`
     * This method will be called when the user clicks the ‘Recommended Style’ button
     * Cloth Detail Pop-up Page (/closet/:id) will be closed and the user will be moved to Outfit Page
+
+#### Component
+
+
+### Backend Design
+|API|GET|POST|PUT|DELETE|
+|------|------|------|------|------|
+|closet/|Get clothes list user uploaded||||
+|closet/add||Add new cloth|||
+|closet/:id|Get cloth image and detail user clicked|||Delete cloth user chose|
+|closet/:id/delete||||Delete cloth user chose?|
+||||||
