@@ -195,5 +195,5 @@ Design and Planning Document
 |outfit/|get outfit list||||
 |outfit/filter|||||
 |outfit/:id|get outfit image and detail user clicked||||
-|outfit/:id/cloth/:id|||||
+|outfit/:id/cloth/:id|get data of clothes in outfit user clicked||||
 ||||||
