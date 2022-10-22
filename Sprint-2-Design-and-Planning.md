@@ -12,21 +12,25 @@ Design and Planning Document
 ## Design Details
 
 ### Views
-1. Closet Page (/closet)
+**1. Closet Page (/closet)**
 * Display all the clothes and labels user uploaded
 * By clicking the ‘Add’ button, a new window that users can upload their new clothes pops up.
-  * Add Cloth Pop-up Page (/closet/add)
-    * User can add new cloth and label into ‘Closet’ page
-    * By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
-    * Label of the image is set either by ML model that classifies the cloth type and color, or user can hard input the label on their own
-    * ‘Add’ button is enabled only when both the cloth image and label is set.
-    * By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the photo of the cloth he/she uploaded
+  * Move to **2. Add Cloth Pop-up Page (/closet/add)**
 * By clicking the cloth image, a new window that shows the details of the cloth pops up.
-  * Cloth Detail Pop-up Page (/closet/:id)
-    * User can see cloth image and detail, get style recommendation and delete the cloth
-    * Cloth image and detail is displayed
-    * By clicking the ‘Delete’ button, user can delete the cloth he/she chose
-    * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (/outfit)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
+  * Move to **Cloth Detail Pop-up Page (/closet/:id)**
+
+**2. Add Cloth Pop-up Page (/closet/add)**
+  * User can add new cloth and label into ‘Closet’ page
+  * By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
+  * Label of the image is set either by ML model that classifies the cloth type and color, or user can hard input the label on their own
+  * ‘Add’ button is enabled only when both the cloth image and label is set.
+  * By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the photo of the cloth he/she uploaded
+
+**3. Cloth Detail Pop-up Page (/closet/:id)**
+  * User can see cloth image and detail, get style recommendation and delete the cloth
+  * Cloth image and detail is displayed
+  * By clicking the ‘Delete’ button, user can delete the cloth he/she chose
+  * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (/outfit)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
 
 ### Frontend Design
 #### Container
