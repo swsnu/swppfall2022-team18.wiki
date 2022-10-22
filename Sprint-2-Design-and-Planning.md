@@ -173,6 +173,83 @@ Design and Planning Document
     - This method will be called when the user clicks `Purchase Link` button
     - Move to external shopping mall site
 
+* Login
+  * `ID Input`
+    - User enters his/her ID.
+  * `PW Input`
+    - User enters his/her Password.
+  * `LoginErrorMessage`
+    - "ID or password does not match".
+  * `clickLoginBtnHandler()`
+    - This method will be called when the user clicks the `Sign In` button.
+    - Check through `loginChecker()` if login is possible when there is an input ID and password.
+    - If Login is impossible, display `LoginErrorMessage`.
+    - If Login is possible, send Login request and navigate to `Home` page (`/home`).
+  * `loginChecker()`
+    - Send a request to check if there is a matching user ID.
+    - If the response is true, check whether it is the same as the password of the response.
+    - Returns true if the ID and password match, and false in all other cases.
+
+* Sign Up
+  * `ID Input`
+    - User enters his/her ID.
+  * `PW Input`
+    - User enters his/her Password.
+  * `PW Input confirmation`
+    - User enters his/her Password.
+  * `existsSameIDError`
+    - "The ID already exists"
+  * `notMatchPWError`
+    - "Password does not match"
+  * `clickSignUpBtnHandler()`
+    - This method will be called when the user clicks the `Sign Up` button
+    - Check whether a user with the same ID exists through `existsSameIDChecker()`.
+    - If the same ID already exists, display `existsSameIDError`
+    - Check that `PW Input` and `PW Input confirmation` are the same, if not the same, display `notMatchPWError`.
+    - If all conditions are passed, send a signup request.
+    - If successful, show pop-up and navigate to `Login` page (`/login`).
+  * `existsSameIDChecker()`
+    - Send a request to check if there is a matching user ID.
+    - Returns true if the user doesn't exist.
+
+* Setting
+  * `name Input`
+    - User enters his/her name.
+  * `Email Input`
+    - User enters his/her email.
+  * `PW Input`
+    - User enters his/her Password.
+  * `PW Input confirmation`
+    - User enters his/her Password.
+  * `notMatchPWError`
+    - "Password does not match"
+  * `clickWithdrawBtnHandler()`
+    - This method will be called when the user clicks the `Withdrawal` button.
+    - Send a withdrawal request, if successful, display pop-up.
+  * `clickEditBtnHandler()`
+    - This method will be called when the user clicks the `Save` button.
+    - Check that `PW Input` and `PW Input confirmation` are the same, if not the same, display `notMatchPWError`.
+    - If `PW Input` and `PW Input confirmation` are the same, send a edit user information request.
+
+* Home
+  * `Image`
+    - Image of clothes in closet
+  * `Outfit Image`
+    - User enters his/her email.
+  * `Label`
+    - Label of selected clothes in outfit
+  * `Description`
+    - Description of outfit
+  * `clickClosetMoreBtnHandler()`
+    - This method will be called when the user clicks the `More` button in the closet preview window.
+    - navigate to `Closet` page (`/closet`).
+  * `clickOutfitMoreBtnHandler()`
+    - This method will be called when the user clicks the `More` button in the outfit preview window.
+    - navigate to `Outfit` page (`/outfit`).
+  * `clickOutfitImgBtnHandler()`
+    - This method will be called when the user clicks the Outfit Image.
+    - navigate to `Outfit Detail` Page (`/outfit/:id`).
+
 
 #### Component
 
