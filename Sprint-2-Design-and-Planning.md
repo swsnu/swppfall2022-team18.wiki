@@ -97,7 +97,52 @@ Design and Planning Document
     * This method will be called when the user clicks the ‘Recommended Style’ button
     * Cloth Detail Pop-up Page (/closet/:id) will be closed and the user will be moved to Outfit Page
 
-- Outfit
+- OutfitList
+  - `Title`
+    - Text data that shows user entered outfit page
+  - `Image`
+    - Outfit images
+  - `Label`
+    - Labels of clothes in outfit
+  - `clickFilerHandler()`
+    - This method will be called when the user clicks the `Filter` button
+    - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
+  - 'clickOutfitDetailHandler()`
+    - This method will be called when the user clicks the image of the outfit
+    - Move to Outfit Detail Page (`outfit/:id`)
+
+- OutfitFilter
+  - `clickFilterCancelHandler()`
+    - This method will be called when the user clicks the `Cancel` button
+    - Outfit Filter Setting Pop-up Page will be closed
+  - `clickFilterConfirmHandler()`
+    - This method will be called when the user clicks the `Confirm` button
+    - Outfit Filter Setting Pop-up Page will be closed and Outfit Page (`/outfit`) will be refreshed with set filter
+    
+
+- Outfit Detail
+  - `Image`
+    - Image of selected outfit
+  - `Label`
+    - Labels of clothes in outfit
+  - `Description`
+    - Description of outfit
+  - `clothImage`
+    - Image of clothes in outfit
+  - `clickOutfitClothDetailHander()`
+    - This method will be called when the user clicks the image of the clothes
+    - Move to Outfit Cloth Detail Page (`outfit/:id/cloth/:id`) 
+    
+- Outfit Cloth Detail
+  - `Image`
+    - Image of selected clothes in outfit
+  - `userImage`
+    - Image of clothes with same label that user has
+  - `Label`
+    - Label of selected clothes in outfit
+  - `clickPurchaseHandler()`
+    - This method will be called when the user clicks `Purchase Link` button
+    - Move to external shopping mall site
 
 
 #### Component
