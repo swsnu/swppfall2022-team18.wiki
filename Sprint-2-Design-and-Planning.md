@@ -20,6 +20,15 @@ Design and Planning Document
   - 무늬 ex) 스트라이프, 체크, 없음(Null) ... 
 - 
 
+(temp) outfit page 에서 필요한 데이터
+Class outfit
+- 코디 이미지
+- 코디 설명
+- 구성하는 옷 리스트
+  - class cloth
+    - 이미지
+    - 라벨 (구분, 종류, 색상, 무늬)
+    - 구매 링크
 
 ### Views
 **1. Closet Page (`/closet`)**
