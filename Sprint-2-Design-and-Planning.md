@@ -303,8 +303,8 @@ Class outfit
 #### User
 |API|GET|POST|PUT|DELETE|
 |------|------|------|------|------|
-|user/|get user list||||
+|user/|get user list|X|X|X|
 |user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
-|user/login/||login user|||
-|user/logout/||logout user|||
+|user/login/|X|login user|X|X|
+|user/logout/|X|logout user|X|X|
 ||||||
