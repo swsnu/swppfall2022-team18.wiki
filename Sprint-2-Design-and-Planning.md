@@ -170,9 +170,6 @@ Design and Planning Document
   * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
     * Add Cloth Pop-up Page (`/closet/add`) will pop up
-  * `clickShowClothDetailHandler()`
-    * This method will be called when the user clicks the photo of the cloth
-    * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
 * Add Cloth
   * `Image`
     * User can add cloth image
@@ -186,8 +183,6 @@ Design and Planning Document
     * Cloth images that user added
   * `Label`
     * Cloth labels
-  * `Detail`
-    * ??
   * `clickDeleteClothHandler()`
     * This method will be called when the user clicks the ‘Delete’ button
     * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and Closet Page will be refreshed
@@ -374,7 +369,10 @@ Design and Planning Document
 
 
 #### Component
-
+* ClosetItem
+  * `clickClothDetailPopupHandler()`
+    * This method will be called when the user clicks the photo of the cloth
+    * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
 
 ### Backend Design
 
