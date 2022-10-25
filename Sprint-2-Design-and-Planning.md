@@ -180,6 +180,8 @@ Class outfit
     - Move to Outfit Detail Page (`outfit/:id`)
 
 - OutfitFilter
+  - `Chosen label`
+    - Selected filter labels
   - `clickClassCategoryHandler()`
     - This method will be called when the user clicks the `Clothes Class` button
     - Show list of Clothes class button
