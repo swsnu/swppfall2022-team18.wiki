@@ -11,24 +11,9 @@ Design and Planning Document
 
 ## Design Details
 ### Model
-(temp) Closet Page에서 필요한 데이터
-- 옷 이미지
-- 옷 라벨
-  - 구분 ex) 상의, 하의, 아우터 ... 
-  - 종류 ex) 셔츠, 티셔츠, 코트, 슬랙스 ... 
-  - 색상 ex) 베이지, 검정색, 흰색 ... 
-  - 무늬 ex) 스트라이프, 체크, 없음(Null) ... 
-- 
 
-(temp) outfit page 에서 필요한 데이터
-Class outfit
-- 코디 이미지
-- 코디 설명
-- 구성하는 옷 리스트
-  - class cloth
-    - 이미지
-    - 라벨 (구분, 종류, 색상, 무늬)
-    - 구매 링크
+![ERD 최종 수정](https://user-images.githubusercontent.com/84242692/197773653-7996d794-6a34-48a2-9ea7-b82be36efd9f.png)
+
 
 ### Views
 **1. Closet Page (`/closet`)**
