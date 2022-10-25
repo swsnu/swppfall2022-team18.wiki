@@ -342,7 +342,6 @@ Class outfit
 |closet/add||Add new cloth|||
 |closet/:id|Get cloth image and detail user clicked|||Delete cloth user chose|
 |closet/:id/delete||||Delete cloth user chose?|
-||||||
 
 #### Outfit
 |API|GET|POST|PUT|DELETE|
@@ -357,7 +356,7 @@ Class outfit
 |outfit/multiplefiltered|get list of outfits that filtered by multiple filters||||
 |outfit/:id|get outfit image and detail user clicked||||
 |outfit/:id/cloth/:id|get data of clothes in outfit user clicked||||
-||||||
+|outfit/:id/cloth/:id/userhave|get list of user clothes that have same label with selected clothes||||
 
 #### User
 |API|GET|POST|PUT|DELETE|
@@ -366,4 +365,3 @@ Class outfit
 |user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
 |user/login/|X|login user|X|X|
 |user/logout/|X|logout user|X|X|
-||||||
