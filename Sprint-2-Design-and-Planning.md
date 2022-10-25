@@ -55,14 +55,23 @@ Class outfit
 - Display all the outfits sorted by popularity
 - By clicking the image of outfit in list
   - move to 6. Outfit Detail page
-- By clicking 'Filter' button
+- By clicking 'Add Label Filter' button
   - move to 5. Outfit Filter Setting Pop-up Page
+- By clicking 'Including My clothes' button
+  - 'Including My Clothes' filter set and page refreshed.
+- By clicking 'Configurable by my Closet' button
+  - 'Configurable by my Closet' filter set and page refreshed.
+- By clicking 'Delete All filter' button
+  - All set filter removes
   
 **5. Outfit Filter Setting Pop-up Page(`/outfit/filter`)**
-- Display all the checklist of filter
-  - 'Including My clothes', 'Configurable by my Closet' button
-  - Clothes type list, Clothes Color list
-- If user check some of the filters and click 'Confirm' button
+- Display categories of filter button
+  - 'Clothes type' button, Clothes Color button, Clothes pattern button, Clothes class button
+- By clicking one of the category of filter button
+  - Display list of labels of that category
+- By clicking one of the label
+  - page refresh and display chosen label
+- If user choose labels and click 'Confirm' button
   - pop-up window is closed, filter applied
 - By clicking 'Cancel' button -> pop-up window is closed
 
@@ -152,9 +161,14 @@ Class outfit
     - Outfit images
   - `Label`
     - Labels of clothes in outfit
-  - `clickFilerHandler()`
-    - This method will be called when the user clicks the `Filter` button
+  - `clickAddFilterHandler()`
+    - This method will be called when the user clicks the `Add Label Filter` button
     - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
+  - `clickDeleteFilterHandler()`
+    - This method will be called when the user clicks the `Delete all Filter` button
+    - 수정중
+  - `clickShowUserHaveHandler()`
+    - This method will be called when the user clicks the `Add Label Filter` button
   - `clickOutfitDetailHandler()`
     - This method will be called when the user clicks the image of the outfit
     - Move to Outfit Detail Page (`outfit/:id`)
