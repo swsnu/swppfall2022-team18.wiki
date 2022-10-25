@@ -348,7 +348,13 @@ Class outfit
 |API|GET|POST|PUT|DELETE|
 |------|------|------|------|------|
 |outfit/|get outfit list||||
-|outfit/filter|||||
+|outfit/recommend|get list of outfits that are configurable by user's closet||||
+|outfit/havecloth|get list of outfits that user have one of the clothes in outfit||||
+|outfit/class/:string|get list of outfits that have :string class label||||
+|outfit/color/:string|get list of outfits that have :string color label||||
+|outfit/type/:string|get list of outfits that have :string type label||||
+|outfit/pattern/:string|get list of outfits that have :string pattern label||||
+|outfit/multiplefiltered|get list of outfits that filtered by multiple filters||||
 |outfit/:id|get outfit image and detail user clicked||||
 |outfit/:id/cloth/:id|get data of clothes in outfit user clicked||||
 ||||||
