@@ -166,20 +166,57 @@ Class outfit
     - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
   - `clickDeleteFilterHandler()`
     - This method will be called when the user clicks the `Delete all Filter` button
-    - 수정중
+    - Call api to get pure list of outfits and page refreshed
   - `clickShowUserHaveHandler()`
-    - This method will be called when the user clicks the `Add Label Filter` button
+    - This method will be called when the user clicks the `Including My clothes` button
+    - Call api to get filtered list of outfits and page refreshed
+    
+  - `clickShowUserCanWearHandler()`
+    - This method will be called when the user clicks the `Configurable by my Closet` button
+    - Call api to get filtered list of outfits and page refreshed   
+    
   - `clickOutfitDetailHandler()`
     - This method will be called when the user clicks the image of the outfit
     - Move to Outfit Detail Page (`outfit/:id`)
 
 - OutfitFilter
+  - `clickClassCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Class` button
+    - Show list of Clothes class button
+  - `clickClassLabelHandler()`
+    - This method will be called when the user clicks one of the `Class label` button
+    - Page refreshed and display chosen label
+
+  - `clickTypeCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Type` button
+    - Show list of Clothes type button
+  - `clickTypeLabelHandler()`
+    - This method will be called when the user clicks one of the `Type label` button
+    - Page refreshed and display chosen label
+
+  - `clickColorCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Color` button
+    - Show list of Clothes color button
+  - `clickColorLabelHandler()`
+    - This method will be called when the user clicks one of the `Color label` button
+    - Page refreshed and display chosen label
+
+  - `clickPatternCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Pattern` button
+    - Show list of Clothes pattern button
+  - `clickPatternLabelHandler()`
+    - This method will be called when the user clicks one of the `Pattern label` button
+    - Page refreshed and display chosen label
+    
   - `clickFilterCancelHandler()`
     - This method will be called when the user clicks the `Cancel` button
     - Outfit Filter Setting Pop-up Page will be closed
+    
   - `clickFilterConfirmHandler()`
     - This method will be called when the user clicks the `Confirm` button
-    - Outfit Filter Setting Pop-up Page will be closed and Outfit Page (`/outfit`) will be refreshed with set filter
+    - Outfit Filter Setting Pop-up Page will be closed
+    - Call api to get filtered list of outfits
+    - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
     
 
 - Outfit Detail
