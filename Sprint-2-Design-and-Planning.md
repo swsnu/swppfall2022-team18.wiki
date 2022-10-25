@@ -5,6 +5,7 @@ Design and Planning Document
 
 ##  Document Revision History
 - **Rev. 1.0** 2022-10-21 - initial version
+- **Rev. 1.1** 2022-10-26 - add ERD, fix frontend design, backend design
 
 ## System Architecture
 
