@@ -305,4 +305,6 @@ Class outfit
 |------|------|------|------|------|
 |user/|get user list||||
 |user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
+|user/login/||login user|||
+|user/logout/||logout user|||
 ||||||
