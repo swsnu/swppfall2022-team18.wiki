@@ -118,6 +118,8 @@ Design and Planning Document
 - Display detail information of selected outfit and the list of clothes that are included in outfit
 - By clicking image of clothes
   - Move to 7. Outfit Clothes Pop-up Page
+- By clicking 'Purchase Link' button
+  - move to Shopping mall page outside
 
 **7. Outfit clothes Pop-up Page (`/outfit/:id/cloth/:id`)**
 - Display detail information of selected clothes
@@ -272,6 +274,9 @@ Design and Planning Document
   - `clickOutfitClothDetailHander()`
     - This method will be called when the user clicks the image of the clothes
     - Move to Outfit Cloth Detail Page (`outfit/:id/cloth/:id`) 
+  - `clickOutfitPurchaseHandler()`
+    - This method will be called when the user clicks `Purchase Link` button
+    - Move to external shopping mall site
     
 - Outfit Cloth Detail
   - `Image`
