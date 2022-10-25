@@ -78,17 +78,19 @@ Design and Planning Document
   * Move to **Cloth Detail Pop-up Page (`/closet/:id`)**
 
 **2. Add Cloth Pop-up Page (`/closet/add`)**
-  * User can add new cloth and label into ‘Closet’ page
-  * By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
+* User can add new cloth and label into ‘Closet’ page
+* By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
   * Label of the image is set either by ML model that classifies the cloth type and color, or user can hard input the label on their own
-  * ‘Add’ button is enabled only when both the cloth image and label is set.
-  * By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the photo of the cloth he/she uploaded
+  * When both the cloth image and label is set -> ‘Add’ button is enabled
+* By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the photo of the cloth he/she uploaded
+* By clicking 'Cancel' button -> pop-up window closed
 
 **3. Cloth Detail Pop-up Page (`/closet/:id`)**
-  * User can see cloth image and detail, get style recommendation and delete the cloth
-  * Cloth image and detail is displayed
-  * By clicking the ‘Delete’ button, user can delete the cloth he/she chose
-  * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
+* User can see cloth image and detail, get style recommendation and delete the cloth
+* Cloth image and detail is displayed
+* By clicking the ‘Delete’ button, user can delete the cloth he/she chose
+* By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
+* By clicking 'Cancel' button -> pop-up window closed
 
 **4. Outfit Page (`/outfit`)**
 - Display all the outfits sorted by popularity
@@ -170,6 +172,7 @@ Design and Planning Document
   * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
     * Add Cloth Pop-up Page (`/closet/add`) will pop up
+
 * Add Cloth
   * `Image`
     * User can add cloth image
@@ -178,6 +181,10 @@ Design and Planning Document
   * `clickAddClothHandler()`
     * This method will be called when the user clicks the ‘Add’ button
     * Add Cloth Pop-up Page (`/closet/add`) will be closed and Closet Page will be refreshed
+  * `clickAddClothCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Add Cloth Pop-up Page will be closed
+
 * Cloth Detail
   * `Image`
     * Cloth images that user added
@@ -189,6 +196,9 @@ Design and Planning Document
   * `clickMoveToRecommendedStyleHandler()`
     * This method will be called when the user clicks the ‘Recommended Style’ button
     * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and the user will be moved to Outfit Page
+  * `clickClothDetailCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Cloth Detail Pop-up Page will be closed
 
 - OutfitList
   - `Title`
