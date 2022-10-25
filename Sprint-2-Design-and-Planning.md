@@ -199,20 +199,19 @@ Design and Planning Document
   * `clickClothDetailCancelHandler()`
     * This method will be called when the user clicks the `Cancel` button
     * Cloth Detail Pop-up Page will be closed
-
 - OutfitList
   - `Title`
     - Text data that shows user entered outfit page
-  - `Image`
-    - Outfit images
-  - `Label`
-    - Labels of clothes in outfit
+  - `Outfit Preview`
+    - Component `OutfitPreview`
   - `clickAddFilterHandler()`
     - This method will be called when the user clicks the `Add Label Filter` button
     - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
+    
   - `clickDeleteFilterHandler()`
     - This method will be called when the user clicks the `Delete all Filter` button
     - Call api to get pure list of outfits and page refreshed
+    
   - `clickShowUserHaveHandler()`
     - This method will be called when the user clicks the `Including My clothes` button
     - Call api to get filtered list of outfits and page refreshed
@@ -220,54 +219,9 @@ Design and Planning Document
   - `clickShowUserCanWearHandler()`
     - This method will be called when the user clicks the `Configurable by my Closet` button
     - Call api to get filtered list of outfits and page refreshed   
-    
-  - `clickOutfitDetailHandler()`
-    - This method will be called when the user clicks the image of the outfit
-    - Move to Outfit Detail Page (`outfit/:id`)
 
-- OutfitFilter
-  - `Chosen label`
-    - Selected filter labels
-  - `clickClassCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Class` button
-    - Show list of Clothes class button
-  - `clickClassLabelHandler()`
-    - This method will be called when the user clicks one of the `Class label` button
-    - Page refreshed and display updated `Chosen label`
 
-  - `clickTypeCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Type` button
-    - Show list of Clothes type button
-  - `clickTypeLabelHandler()`
-    - This method will be called when the user clicks one of the `Type label` button
-    - Page refreshed and display updated `Chosen label`
-
-  - `clickColorCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Color` button
-    - Show list of Clothes color button
-  - `clickColorLabelHandler()`
-    - This method will be called when the user clicks one of the `Color label` button
-    - Page refreshed and display updated `Chosen label`
-
-  - `clickPatternCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Pattern` button
-    - Show list of Clothes pattern button
-  - `clickPatternLabelHandler()`
-    - This method will be called when the user clicks one of the `Pattern label` button
-    - Page refreshed and display updated `Chosen label`
-    
-  - `clickFilterCancelHandler()`
-    - This method will be called when the user clicks the `Cancel` button
-    - Outfit Filter Setting Pop-up Page will be closed
-    
-  - `clickFilterConfirmHandler()`
-    - This method will be called when the user clicks the `Confirm` button
-    - Outfit Filter Setting Pop-up Page will be closed
-    - Call api to get filtered list of outfits
-    - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
-    
-
-- Outfit Detail
+- OutfitDetail
   - `Image`
     - Image of selected outfit
   - `Label`
@@ -278,19 +232,8 @@ Design and Planning Document
     - Image of clothes in outfit
   - `clickOutfitClothDetailHander()`
     - This method will be called when the user clicks the image of the clothes
-    - Move to Outfit Cloth Detail Page (`outfit/:id/cloth/:id`) 
+    - Outfit Cloth Detail Page (`outfit/:id/cloth/:id`) will pop up
   - `clickOutfitPurchaseHandler()`
-    - This method will be called when the user clicks `Purchase Link` button
-    - Move to external shopping mall site
-    
-- Outfit Cloth Detail
-  - `Image`
-    - Image of selected clothes in outfit
-  - `userImage`
-    - Image of clothes with same label that user has
-  - `Label`
-    - Label of selected clothes in outfit
-  - `clickPurchaseHandler()`
     - This method will be called when the user clicks `Purchase Link` button
     - Move to external shopping mall site
 
@@ -383,6 +326,66 @@ Design and Planning Document
   * `clickClothDetailPopupHandler()`
     * This method will be called when the user clicks the photo of the cloth
     * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
+- OutfitPreview
+  - `Image`
+    - Image of Outfit
+  - `Label`
+    - Labels of Outfit
+  - `clickOutfitDetailHandler()`
+    - This method will be called when the user clicks the image of the outfit
+    - Move to Outfit Detail Page (`outfit/:id`)
+
+- OutfitFilter
+  - `Chosen label`
+    - Selected filter labels
+  - `clickClassCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Class` button
+    - Show list of Clothes class button
+  - `clickClassLabelHandler()`
+    - This method will be called when the user clicks one of the `Class label` button
+    - Page refreshed and display updated `Chosen label`
+
+  - `clickTypeCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Type` button
+    - Show list of Clothes type button
+  - `clickTypeLabelHandler()`
+    - This method will be called when the user clicks one of the `Type label` button
+    - Page refreshed and display updated `Chosen label`
+
+  - `clickColorCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Color` button
+    - Show list of Clothes color button
+  - `clickColorLabelHandler()`
+    - This method will be called when the user clicks one of the `Color label` button
+    - Page refreshed and display updated `Chosen label`
+
+  - `clickPatternCategoryHandler()`
+    - This method will be called when the user clicks the `Clothes Pattern` button
+    - Show list of Clothes pattern button
+  - `clickPatternLabelHandler()`
+    - This method will be called when the user clicks one of the `Pattern label` button
+    - Page refreshed and display updated `Chosen label`
+    
+  - `clickFilterCancelHandler()`
+    - This method will be called when the user clicks the `Cancel` button
+    - Outfit Filter Setting Pop-up Page will be closed
+    
+  - `clickFilterConfirmHandler()`
+    - This method will be called when the user clicks the `Confirm` button
+    - Outfit Filter Setting Pop-up Page will be closed
+    - Call api to get filtered list of outfits
+    - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
+    
+- OutfitClothDetail
+  - `Image`
+    - Image of selected clothes in outfit
+  - `userImage`
+    - Image of clothes with same label that user has
+  - `Label`
+    - Label of selected clothes in outfit
+  - `clickPurchaseHandler()`
+    - This method will be called when the user clicks `Purchase Link` button
+    - Move to external shopping mall site
 
 ### Backend Design
 
