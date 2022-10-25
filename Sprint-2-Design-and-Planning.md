@@ -14,6 +14,60 @@ Design and Planning Document
 
 ![ERD 최종 수정](https://user-images.githubusercontent.com/84242692/197773653-7996d794-6a34-48a2-9ea7-b82be36efd9f.png)
 
+ * User
+ - UserID PK varchar
+ - Name NULL varchar
+ - PW varchar
+ - Email NULL varchar
+
+ * Closet
+ - UserID PK int FK >- User.UserID
+ - ClothID int FK >- UserCloth.ClothID
+
+ * Outfit
+ - OutfitID PK int
+ - OutfitInfo varchar
+ - Rank int
+ - PurchaseLink varchar
+ - ImageLink varchar
+ - TopID NULL int FK >- SampleCloth.ClothID
+ - BottomID NULL int FK >- SampleCloth.ClothID
+ - OuterID NULL int FK >- SampleCloth.ClothID
+ - Others NULL int FK >- SampleCloth.ClothID
+
+ * UserCloth
+ - ClothID PK int
+ - Name varchar(200)
+ - ImageLink varchar
+ - LabelClass int FK >- ClassLabel.ClassID
+ - LabelType int FK >- TypeLabel.TypeID
+ - LabelColor int FK >- ColorLabel.ColorID
+ - LabelPattern NULL int FK >- PatternLabel.PatternID
+
+ * SampleCloth
+ - ClothID PK int
+ - Name varchar(200)
+ - ImageLink varchar
+ - LabelClass int FK >- ClassLabel.ClassID
+ - LabelType int FK >- TypeLabel.TypeID
+ - LabelColor int FK >- ColorLabel.ColorID
+ - LabelPattern NULL int FK >- PatternLabel.PatternID
+
+ * TypeLabel
+ - TypeID PK int
+ - Name varchar
+
+ * ClassLabel
+ - ClassID PK int
+ - Name varchar
+
+ * ColorLabel
+ - ColorID PK int
+ - Name varchar
+
+ * PatternLabel
+ - PatternID PK int
+ - Name varchar
 
 ### Views
 **1. Closet Page (`/closet`)**
