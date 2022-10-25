@@ -340,8 +340,7 @@ Class outfit
 |------|------|------|------|------|
 |closet/|Get clothes list user uploaded||||
 |closet/add||Add new cloth|||
-|closet/:id|Get cloth image and detail user clicked|||Delete cloth user chose|
-|closet/:id/delete||||Delete cloth user chose?|
+|closet/:id|Get cloth image and detail user clicked||Edit cloth user chose|Delete cloth user chose|
 
 #### Outfit
 |API|GET|POST|PUT|DELETE|
