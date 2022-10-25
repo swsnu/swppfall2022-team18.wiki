@@ -187,28 +187,28 @@ Class outfit
     - Show list of Clothes class button
   - `clickClassLabelHandler()`
     - This method will be called when the user clicks one of the `Class label` button
-    - Page refreshed and display chosen label
+    - Page refreshed and display updated `Chosen label`
 
   - `clickTypeCategoryHandler()`
     - This method will be called when the user clicks the `Clothes Type` button
     - Show list of Clothes type button
   - `clickTypeLabelHandler()`
     - This method will be called when the user clicks one of the `Type label` button
-    - Page refreshed and display chosen label
+    - Page refreshed and display updated `Chosen label`
 
   - `clickColorCategoryHandler()`
     - This method will be called when the user clicks the `Clothes Color` button
     - Show list of Clothes color button
   - `clickColorLabelHandler()`
     - This method will be called when the user clicks one of the `Color label` button
-    - Page refreshed and display chosen label
+    - Page refreshed and display updated `Chosen label`
 
   - `clickPatternCategoryHandler()`
     - This method will be called when the user clicks the `Clothes Pattern` button
     - Show list of Clothes pattern button
   - `clickPatternLabelHandler()`
     - This method will be called when the user clicks one of the `Pattern label` button
-    - Page refreshed and display chosen label
+    - Page refreshed and display updated `Chosen label`
     
   - `clickFilterCancelHandler()`
     - This method will be called when the user clicks the `Cancel` button
