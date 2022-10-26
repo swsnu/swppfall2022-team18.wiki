@@ -427,3 +427,17 @@ Our service provides users to upload their clothes in the online closet and to g
 Other frontend pages, e.g. `Home page`, displays previews of `Closet page` and `Outfit page`, so our team planned to implement these two pages   prior to other pages, and then move on to implementing `Home page`, `Sign Up page` and `Settings page`. But before implementing the two pages, we'll implement `Log In page` and related backend software to set up a skeleton code for our convenience(Sprint2, please see the below table for the details). After that we'll move on to `Closet page` and `Outfit page`. Although these pages have relations to each other as user should first visit `Closet page` -> choose a cloth he/she want to take on -> and then move on to `Outfit page` to get an outfit recommendation, we do not think there would be any components or formats that could be used for both pages, so we planned to implement the two pages and their backends at the same time (Sprint 3-1, please see the below table for the details). As a last phase we'll implement `Home page`, `Sign Up page` and `Settings page`(Sprint 3-2, please see the below table for the details).
 
 After all of these work are finished, we'll implement testing codes for the front & backend to ensure the program works properly. All members are going to implement both frontend and backend, and all issues and communication would be share in issue and PR page. Details for the implementation schedule are planned as below.
+
+
+| Sprint | Page | Description | Expected Duration | Assignee |
+| -- | -- | -- | -- | -- |
+|2|Log In||3 days|Jaeyoung|
+|3|Closet||3 days|Pyojin, Jaeyoung|
+|3|Outfit||3 days|Junyoung, Pyojin|
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
+||||||
