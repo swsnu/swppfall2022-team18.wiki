@@ -420,3 +420,14 @@ Design and Planning Document
 |user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
 |user/login/|X|login user|X|X|
 |user/logout/|X|logout user|X|X|
+
+## Implementation Plan
+Our service provides users to upload their clothes in the online closet and to get recommendation of the outfit based on the cloth user chose. Thus `Closet page` and `Outfit page` are key features of our service to achieve our service's goal. As these pages have to handle many functions user can do inside, our team planned to separated these pages into several components in a software development aspect, and treat as key features to implement.
+
+Other frontend pages, e.g. `Home page`, displays previews of `Closet page` and `Outfit page`, so our team planned to implement these two pages   prior to other pages, and then move on to implementing `Home page`, `Sign Up page` and `Settings page`. But before implementing the two pages, we'll implement `Log In page` and related backend software to set up a skeleton code for our convenience(Sprint2, please see the below table for the details). After that we'll move on to `Closet page` and `Outfit page`. These pages have relations to each other as user should first visit `Closet page` -> choose a cloth he/she want to take on -> and then move on to `Outfit page` to get an outfit recommendation. However we do not think there would be any components or formats that could be used for both pages, we planned to implement the two pages and their backends at the same time (Sprint 3, please see the below table for the details). As a last phase 
+
+
+///
+It is easy to implement frontend components after implement related backend models. All backend models should be implemented earlier than other services, and the model should remain unchanged until the project is over. When the model is fixed, the API will be implemented with reducers in frontend components. After that, the testings for both frontend and backend will be followed to ensure the frontend and backend work properly
+
+Every members will challenge to implement both backend and frontend. All issues and communication should share with issue page and PR page. Below table is feature and assignee of the service.
