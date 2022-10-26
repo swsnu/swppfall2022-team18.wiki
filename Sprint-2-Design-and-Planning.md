@@ -421,14 +421,14 @@ Design and Planning Document
 
 #### Closet
 
-|API|GET|POST|PUT|DELETE|
+| API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
 |closet/|Get clothes list user uploaded|X|X|X|
 |closet/add|X|Add new cloth|X|X|
 |closet/:id|Get cloth image and detail user clicked|X|Edit cloth user chose|Delete cloth user chose|
 
 #### Outfit
-|API|GET|POST|PUT|DELETE|
+| API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
 |outfit/|get outfit list|X|X|X|
 |outfit/recommend|get list of outfits that are configurable by user's closet|X|X|X|
@@ -443,7 +443,7 @@ Design and Planning Document
 |outfit/:id/cloth/:id/userhave|get list of user clothes that have same label with selected clothes|X|X|X|
 
 #### User
-|API|GET|POST|PUT|DELETE|
+| API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
 |user/|get user list|X|X|X|
 |user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
@@ -464,10 +464,10 @@ All members are going to implement both frontend and backend - details for the i
 
 ### Frontend
 | Sprint | Page | Description | Expected Duration | Assignee | Possible Risks |
-| -- | -- | -- | -- | -- | -- |
+| :--: | -- | -- | :--: | :--: | -- |
 |2|Log In|Log-in page for a user|2 days|Jaeyoung| |
 |3-1|Closet|Displays user clothes|3 days|Pyojin, Jaeyoung| |
-|3-1|Outfit|Displays popular outfits and outfit recommendation|4 days|Junyoung, Pyojin| |
+|3-1|Outfit|Displays popular outfits and outfit recommendation|4 days|Junyoung, Pyojin|Error while handling filters|
 |3-2|Sign up|Sign-up page for a user|1 day|Junkyoung| |
 |3-2|Settings|Settings page for a user|1 day|Junkyoung| |
 |3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days|| |
@@ -476,10 +476,10 @@ All members are going to implement both frontend and backend - details for the i
 
 ### Backend
 | Sprint | Page | Description | Expected Duration | Assignee | Possible Risks |
-| -- | -- | -- | -- | -- | -- |
+| :--: | -- | -- | :--: | :--: | -- |
 |2|Log In|Handle user log-in|2 days|Jaeyoung| |
 |3|Closet|Handle closet-related functions & data|7 days|| |
-|3|Outfit|Handle outfit-related functions & data|7 days|| |
+|3|Outfit|Handle outfit-related functions & data|7 days||Error while handling filters|
 
 
 ## Testing plan
