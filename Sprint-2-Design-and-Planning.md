@@ -234,6 +234,9 @@ Design and Planning Document
   - `clickOutfitPurchaseHandler()`
     - This method will be called when the user clicks `Purchase Link` button
     - Move to external shopping mall site
+  * `clickOutfitDetailCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Cloth Detail Pop-up Page will be closed
 
 - OutfitClothDetail
   - `Image`
@@ -245,6 +248,9 @@ Design and Planning Document
   - `clickPurchaseHandler()`
     - This method will be called when the user clicks `Purchase Link` button
     - Move to external shopping mall site
+  * `clickOutfitClothDetailCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Cloth Detail Pop-up Page will be closed
 
 * Login
   * `ID Input`
