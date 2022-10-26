@@ -417,6 +417,11 @@ Design and Planning Document
     - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
 
 
+#### Frontend Relation
+![FrontendRelation_1](https://user-images.githubusercontent.com/50572383/198072368-b1b6873c-3c63-431b-8237-c2d9fb5ab1b6.png)
+![FrontendRelation_2](https://user-images.githubusercontent.com/50572383/198072382-c0d8ec8e-2a6f-41c9-8f09-1c343d94083c.png)
+
+
 ### Backend Design
 
 #### Closet
