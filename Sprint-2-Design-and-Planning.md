@@ -271,14 +271,14 @@ Design and Planning Document
     - If `PW Input` and `PW Input confirmation` are the same, send a edit user information request.
 
 * Home
-  * 'Closet Div'
-    * `ClosetItem`
+  * Closet Div
+    * ClosetItem
       - component of clothes in closet
-  * 'Today's Outfit'
-    * `OutfitPreview`
+  * Today's Outfit
+    * OutfitPreview
       - component of Outfits
-  * 'Outfits'
-    * 'OutfitPreview'
+  * Outfits
+    * OutfitPreview
       - component of Outfits
   * `clickClosetMoreBtnHandler()`
     - This method will be called when the user clicks the `More` button in the closet preview window.
