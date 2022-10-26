@@ -338,6 +338,19 @@ Design and Planning Document
 
 
 #### Component
+* Header
+  - `Text`
+    - Text of our survice name 'oOo'
+  * `clickHeaderHandler()`
+    * This method will be called when the user clicks the text of Header
+    * Move to Home Page ('/Home')
+  * `clickInfoHandler()`
+    * This method will be called when the user clicks the '내 정보' button
+    * Move to Setting Page ('/Setting')
+  * `clickLogOutHandler()`
+    * This method will be called when the user clicks the '로그아웃' button
+    * Move to first page ('Signin/up')
+
 * ClosetItem
   - `Image`
     - Image of Outfit
