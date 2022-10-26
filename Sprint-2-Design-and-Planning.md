@@ -428,16 +428,21 @@ Other frontend pages, e.g. `Home page`, displays previews of `Closet page` and `
 
 After all of these work are finished, we'll implement testing codes for the front & backend to ensure the program works properly. All members are going to implement both frontend and backend, and all issues and communication would be share in issue and PR page. Details for the implementation schedule are planned as below.
 
-
+### Frontend
 | Sprint | Page | Description | Expected Duration | Assignee |
 | -- | -- | -- | -- | -- |
-|2|Log In||3 days|Jaeyoung|
-|3|Closet||3 days|Pyojin, Jaeyoung|
-|3|Outfit||3 days|Junyoung, Pyojin|
+|2|Log In|Log-in page for a user|2 days|Jaeyoung|
+|3-1|Closet|Displays user clothes|3 days|Pyojin, Jaeyoung|
+|3-1|Outfit|Displays popular outfits and outfit recommendation|4 days|Junyoung, Pyojin|
+|3-2|Sign up|Sign-up page for a user|1 day||
+|3-2|Settings|Settings page for a user|1 day||
+|3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days||
+|3|||||
 ||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
+
+### Backend
+| Sprint | Page | Description | Expected Duration | Assignee |
+| -- | -- | -- | -- | -- |
+|2|Log In|Handle user log-in|2 days|Jaeyoung|
+|3|Closet|Handle closet-related functions & data|7 days||
+|3|Outfit|Handle outfit-related functions & data|7 days||
