@@ -434,8 +434,8 @@ After all of these work are finished, we'll implement testing codes for the fron
 |2|Log In|Log-in page for a user|2 days|Jaeyoung|
 |3-1|Closet|Displays user clothes|3 days|Pyojin, Jaeyoung|
 |3-1|Outfit|Displays popular outfits and outfit recommendation|4 days|Junyoung, Pyojin|
-|3-2|Sign up|Sign-up page for a user|1 day||
-|3-2|Settings|Settings page for a user|1 day||
+|3-2|Sign up|Sign-up page for a user|1 day|Junkyoung|
+|3-2|Settings|Settings page for a user|1 day|Junkyoung|
 |3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days||
 |3|||||
 ||||||
