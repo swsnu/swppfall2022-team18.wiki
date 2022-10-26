@@ -166,10 +166,7 @@ Design and Planning Document
 * Closet
   * `Title`
     * Text data that shows user entered closet page
-  * `Image`
-    * Cloth images that user added
-  * `Label`
-    * Cloth labels
+  * `ClosetItem`
   * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
     * Add Cloth Pop-up Page (`/closet/add`) will pop up
