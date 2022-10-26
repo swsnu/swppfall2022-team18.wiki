@@ -423,6 +423,7 @@ Design and Planning Document
 |user/login/|X|login user|X|X|
 |user/logout/|X|logout user|X|X|
 
+
 ## Implementation Plan
 Our service provides users to upload their clothes in the online closet and to get recommendation of the outfit based on the cloth user chose. Thus `Closet page` and `Outfit page` are key features of our service to achieve our service's goal. As these pages have to handle many functions user can do inside, our team planned to separated these pages into several components in a software development aspect, and treat as key features to implement.
 
@@ -449,16 +450,13 @@ After all of these work are finished, we'll implement testing codes for the fron
 |3|Closet|Handle closet-related functions & data|7 days||
 |3|Outfit|Handle outfit-related functions & data|7 days||
 
-아래는 참고용(수정필요)
+
 ## Testing plan
 ### Unit testing
-We need to test for both frontend and backend. All components and modules need to be tested. For the frontend, we use React and Redux, so we will use Jest and Enzyme for framework. We will use Mock and Spy for components with externel depedency. For the backend, we use Django, so we will use Django’s TestCase class which is based on Python unittest.
+A purpose of a unit testing is to determine if the unit works as intended and to detect bug early so that we can find and fix it which would be hard to be fixed later testing stages. We're going to test every components of both front & backend. For framework, we're going to use Jest/Enzyme and Mock/Spy for components that has external dependency. We're going to use Django's TestCase class for the backend.
 
 ### Functional testing
-We will test all RESTful APIs. Test will check wheter APIs give appropriate response, or do appropriate action. Also we will test the functions are well working by checking the results or responses for the components For the frontend, we will use Jest and Enzyme for testing APIs used by React and Redux. For the backend, we will use Django’s TestCase class which is based on Python unittest.
+A purpose of a functional testing is to verify that each feature works as intended, and it involves comparing each function to the relevant requirements of the function to determine whether it shows the output as user expected. We're going to test if APIs are returning appropriate response or functions as it is intended to. Again, Jest/Enzyme will be used for testing the frontend code and Django's TestCase will be used for the backend code.
 
-### Acceptance & Integration Testing
-For the accpetance test, we have to check whether desired changes are maded when some event occurs. We will use Jest and Enzyme for the testing. For the integration test, we will use Travis CI.
-
-### Testing goal
-Our goal is to achieve above 90% of test coverage, with appropriate tests.
+### Acceptance & Integration Test
+A purpose of an acceptance test is to verify appropriate changes are made as intended after certain event - Jest and Enzyme will be used. Travis will be used for an integration test.
