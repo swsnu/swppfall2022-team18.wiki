@@ -3,7 +3,7 @@ Design and Planning Document
 
 10/21/2022, version 1.0
 
-##  Document Revision History
+## Document Revision History
 - **Rev. 1.0** 2022-10-21 - initial version
 - **Rev. 1.1** 2022-10-26 - add ERD, fix frontend design, backend design
 
@@ -446,3 +446,17 @@ After all of these work are finished, we'll implement testing codes for the fron
 |2|Log In|Handle user log-in|2 days|Jaeyoung|
 |3|Closet|Handle closet-related functions & data|7 days||
 |3|Outfit|Handle outfit-related functions & data|7 days||
+
+아래는 참고용(수정필요)
+## Testing plan
+### Unit testing
+We need to test for both frontend and backend. All components and modules need to be tested. For the frontend, we use React and Redux, so we will use Jest and Enzyme for framework. We will use Mock and Spy for components with externel depedency. For the backend, we use Django, so we will use Django’s TestCase class which is based on Python unittest.
+
+### Functional testing
+We will test all RESTful APIs. Test will check wheter APIs give appropriate response, or do appropriate action. Also we will test the functions are well working by checking the results or responses for the components For the frontend, we will use Jest and Enzyme for testing APIs used by React and Redux. For the backend, we will use Django’s TestCase class which is based on Python unittest.
+
+### Acceptance & Integration Testing
+For the accpetance test, we have to check whether desired changes are maded when some event occurs. We will use Jest and Enzyme for the testing. For the integration test, we will use Travis CI.
+
+### Testing goal
+Our goal is to achieve above 90% of test coverage, with appropriate tests.
