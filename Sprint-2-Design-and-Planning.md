@@ -336,6 +336,10 @@ Design and Planning Document
 
 #### Component
 * ClosetItem
+  - `Image`
+    - Image of Outfit
+  - `Label`
+    - Labels of Outfit
   * `clickClothDetailPopupHandler()`
     * This method will be called when the user clicks the photo of the cloth
     * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
