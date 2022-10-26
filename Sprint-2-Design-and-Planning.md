@@ -25,6 +25,11 @@ Design and Planning Document
    * UserID PK int FK >- User.UserID
    * ClothID int FK >- UserCloth.ClothID 
 
+ * Calendar
+   * UserID PK int FK >- User.UserID
+   * ClothID PK int FK >- UserCloth.ClothID 
+   * WearDate date
+
  * Outfit
    * OutfitID PK int
    * OutfitInfo varchar
