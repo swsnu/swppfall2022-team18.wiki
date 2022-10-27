@@ -156,7 +156,7 @@ Design and Planning Document
   * There is a closet preview window, and the user can see three photos of clothes the user have registered in the closet.
   * The user can access `Closet` page (`/closet`) by pressing `More` button in the closet preview window.
   * In today's coordination window, the user can see a picture of coordination and coordination information.
-  * Press 'Wear' button in today's coordination window, the data of date is recorded.
+  * Press `Wear` button in today's coordination window, the data of date is recorded.
   * The user can see photos of popular coordinators and information on coordinators in the Popular Coordinators window.
   * Tap the popular coordinator picture to go to `Outfit Detail` Page (`/outfit/:id`).
   * Press `More` button in the Popular Coordinator window to go to `Outfit` Page (`/outfit`).
