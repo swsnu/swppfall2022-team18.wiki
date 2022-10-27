@@ -489,8 +489,6 @@ All members are going to implement both frontend and backend - details for the i
 |3-2|Sign up|Sign-up page for a user|1 day|Junkyoung| |
 |3-2|Settings|Settings page for a user|1 day|Junkyoung| |
 |3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days|| |
-|3||||| |
-|||||| |
 
 ### Backend
 | Sprint | Page | Description | Expected Duration | Assignee | Possible Risks |
