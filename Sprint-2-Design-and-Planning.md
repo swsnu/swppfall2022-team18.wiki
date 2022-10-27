@@ -168,6 +168,10 @@ Design and Planning Document
   * The modified information is saved through `Save` button and moved to `Home` page (`/home`).
 
 ### Frontend Design
+
+![frontend design](https://user-images.githubusercontent.com/84242692/198182656-7c2e5127-5887-479f-93e6-bad0bf7dd53f.png)
+
+
 #### Container
 * Closet
   * `Title`
