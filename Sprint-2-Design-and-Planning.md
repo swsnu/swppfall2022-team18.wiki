@@ -95,6 +95,7 @@ Design and Planning Document
 **3. Cloth Detail Pop-up Page (`/closet/:id`)**
 * User can see cloth image and detail, get style recommendation and delete the cloth
 * Cloth image and detail is displayed
+* Calender is displayed and user can record when they wear the cloth
 * By clicking the ‘Delete’ button, user can delete the cloth he/she chose
 * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
 * By clicking 'Cancel' button -> pop-up window closed
@@ -155,6 +156,7 @@ Design and Planning Document
   * There is a closet preview window, and the user can see three photos of clothes the user have registered in the closet.
   * The user can access `Closet` page (`/closet`) by pressing `More` button in the closet preview window.
   * In today's coordination window, the user can see a picture of coordination and coordination information.
+  * Press 'Wear' button in today's coordination window, the data of date is recorded.
   * The user can see photos of popular coordinators and information on coordinators in the Popular Coordinators window.
   * Tap the popular coordinator picture to go to `Outfit Detail` Page (`/outfit/:id`).
   * Press `More` button in the Popular Coordinator window to go to `Outfit` Page (`/outfit`).
@@ -346,6 +348,9 @@ Design and Planning Document
   * `clickSettingBtnHandler()`
     - This method will be called when the user clicks the `My Setting` button.
     - navigate to `Setting` Page (`/setting`).
+  * `clickWearHandler()`
+    - This method will be called when the user clicks the 'Wear' button.
+    - Save date data.
 
 
 #### Component
@@ -435,7 +440,9 @@ Design and Planning Document
 |------|------|------|------|------|
 |closet/|Get clothes list user uploaded|X|X|X|
 |closet/add|X|Add new cloth|X|X|
-|closet/:id|Get cloth image and detail user clicked|X|Edit cloth user chose|Delete cloth user chose|
+|closet/:id|Get cloth image and detail user clicked|Post data on when user wore the cloth|Edit cloth user chose|Delete cloth user chose|
+
+
 
 #### Outfit
 | API | GET | POST | PUT | DELETE |
