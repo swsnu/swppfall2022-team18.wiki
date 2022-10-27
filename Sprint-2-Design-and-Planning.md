@@ -350,7 +350,7 @@ Design and Planning Document
     - navigate to `Setting` Page (`/setting`).
   * `clickWearHandler()`
     - This method will be called when the user clicks the 'Wear' button.
-    - Save date data.
+    - Post data on when user wore the cloth
 
 
 #### Component
