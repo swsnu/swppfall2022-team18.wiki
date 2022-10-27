@@ -429,7 +429,8 @@ Design and Planning Document
 
 #### Frontend Relation
 ![FrontendRelation_2](https://user-images.githubusercontent.com/50572383/198072382-c0d8ec8e-2a6f-41c9-8f09-1c343d94083c.png)
-![FrontendRelation_1](https://user-images.githubusercontent.com/50572383/198073291-2e835805-99b9-4ca5-8600-1a33978c8c6c.png)
+![FrontendRelation_3](https://user-images.githubusercontent.com/50572383/198284639-b9111963-fe79-454d-9597-a768de871d9f.png)
+
 
 
 ### Backend Design
