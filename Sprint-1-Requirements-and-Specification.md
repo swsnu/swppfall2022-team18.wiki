@@ -38,7 +38,7 @@ Taking these into consideration, we thought changing the focus from the clothing
 
 ## User Stories
 
-### **User Story #1 (sprint 2)**
+### **User Story #1 (sprint 3)**
 - Feature 
   - User can see user closet's preview, today’s outfit, popular outfit on the ‘Home page’
 - Preconditions
@@ -53,7 +53,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - When the user is on the ‘Home page’
   - Then the user can see the user's closet preview tab, "today's outfit" tab, and "popular outfit" tab
 
-### **User Story #2 (sprint 2)**
+### **User Story #2 (sprint 3)**
 - Feature 
   - User can see the list of the user's clothes on the 'Closet page'
 - Preconditions
@@ -70,7 +70,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - Then the user moves to the ‘Closet page’
   - And user can see the list of clothes that the user puts in
 
-### **User Story #3 (sprint 2)**
+### **User Story #3 (sprint 3)**
 - Feature 
   - User can upload pictures of your clothes in the ‘Closet page’
 - Preconditions
@@ -113,7 +113,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - And user can see labels of selected clothes
   - And user can see the button “코디 추천 받기”
 
-### **User Story #5 (sprint 2)**
+### **User Story #5 (sprint 3)**
 - Feature 
   - User can get recommendations of outfit for selected clothes
 - Preconditions
@@ -134,7 +134,7 @@ Taking these into consideration, we thought changing the focus from the clothing
   - Then user moves to the "Outfit page"
   - And the filter is set to check selected clothes
 
-### **User Story #6 (sprint 2)**
+### **User Story #6 (sprint 3)**
 - Feature 
   - User can see the list of outfits on the 'Outfit page'
 - Preconditions
