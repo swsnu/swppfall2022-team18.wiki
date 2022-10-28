@@ -2,9 +2,11 @@
 Requirements and Specification Document
 
 10/14/2022, version 1.0
+10/28/2022, version 1.1
 
 ##  Document Revision History
 - **Rev. 1.0** 2022-10-14 - initial version
+- **Rev. 1.1** 2022-10-28 - Change implementation plan
 
 ## Project Abstract
 Recommend Your Outfit(oOo) is a service that analyzes what clothes you have and recommend possible outfits & fashion you can create. Unlike other online fashion services we focus not on clothes itself but on ourselves who actually wear the cloth, and try to help them get to know about current fashion trends and styles more easily.
