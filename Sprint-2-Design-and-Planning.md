@@ -13,12 +13,12 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![erd 최최최종](https://user-images.githubusercontent.com/84242692/198040098-de3b96a3-047a-4f8c-be53-d74930feed92.png)
+![erd 1028](https://user-images.githubusercontent.com/84242692/198563345-f27229dd-fbd7-465d-839c-6ad839772c2b.png)
 
 
  * User
    * UserID PK varchar
-   * Name NULL varchar
+   * Name varchar
    * PW varchar
    * Email NULL varchar
 
@@ -142,13 +142,13 @@ Design and Planning Document
 **8. Login Page (`/login`)**
   * User can log in and access `Sign Up` Page (`/signup`).
   * By clicking `Sign Up` button, user can access `Sign Up` Page (`/signup`).
-  * When the user enters the ID and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
-  * When the user enters the ID and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
-  * If there is no user whose ID and password match, the letter "ID or password does not match" appears under the password input area.
+  * When the user enters the name and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
+  * When the user enters the name and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
+  * If there is no user whose name and password match, the letter "name or password does not match" appears under the password input area.
 
 **9. SignUp Page (`/signup`)**
-  * If the user enters ID, password, and password confirmation and presses `Sign Up` button, you can sign up.
-  * If the ID already exists, the letter "The ID already exists" appears under the PW confirmation area, and the user cannot sign up.
+  * If the user enters name, password, and password confirmation and presses `Sign Up` button, you can sign up.
+  * If the name already exists, the letter "The name already exists" appears under the PW confirmation area, and the user cannot sign up.
   * If the PW input and PW confirmation input are not the same, the letter 'Password does not match' appears at the bottom of the PW confirmation area and cannot sign up.
   * If the subscription is successful, the user is moved to `Login` page (`/login`) with a pop-up stating that the subscription was successful.
 
@@ -164,7 +164,7 @@ Design and Planning Document
   * Press `Logout` button to go to `Login` page (`/login`) and logout.
 
 **11. Setting Page (`/setting`)**
-  * The user can modify his/her names, emails, and passwords.
+  * The user can modify his/her name, email, and password.
   * When modifying a password, the password and password confirmation input values must be the same.
   * The user can withdraw through `Withdrawal` button.
   * The modified information is saved through `Save` button and moved to `Home` page (`/home`).
@@ -266,47 +266,47 @@ Design and Planning Document
     * Cloth Detail Pop-up Page will be closed
 
 * Login
-  * `ID Input`
-    - User enters his/her ID.
+  * `Name Input`
+    - User enters his/her Name.
   * `PW Input`
     - User enters his/her Password.
   * `LoginErrorMessage`
-    - "ID or password does not match".
+    - "Name or password does not match".
   * `clickLoginBtnHandler()`
     - This method will be called when the user clicks the `Sign In` button.
-    - Check through `loginChecker()` if login is possible when there is an input ID and password.
+    - Check through `loginChecker()` if login is possible when there are an input name and password.
     - If Login is impossible, display `LoginErrorMessage`.
     - If Login is possible, send Login request and navigate to `Home` page (`/home`).
   * `loginChecker()`
-    - Send a request to check if there is a matching user ID.
+    - Send a request to check if there is a matching user name.
     - If the response is true, check whether it is the same as the password of the response.
-    - Returns true if the ID and password match, and false in all other cases.
+    - Returns true if the name and password match, and false in all other cases.
 
 * Sign Up
-  * `ID Input`
-    - User enters his/her ID.
+  * `Name Input`
+    - User enters his/her Name.
   * `PW Input`
     - User enters his/her Password.
   * `PW Input confirmation`
     - User enters his/her Password.
   * `existsSameIDError`
-    - "The ID already exists"
+    - "The Name already exists"
   * `notMatchPWError`
     - "Password does not match"
   * `clickSignUpBtnHandler()`
     - This method will be called when the user clicks the `Sign Up` button
-    - Check whether a user with the same ID exists through `existsSameIDChecker()`.
-    - If the same ID already exists, display `existsSameIDError`
+    - Check whether a user with the same name exists through `existsSameIDChecker()`.
+    - If the same name already exists, display `existsSameIDError`
     - Check that `PW Input` and `PW Input confirmation` are the same, if not the same, display `notMatchPWError`.
     - If all conditions are passed, send a signup request.
     - If successful, show pop-up and navigate to `Login` page (`/login`).
   * `existsSameIDChecker()`
-    - Send a request to check if there is a matching user ID.
+    - Send a request to check if there is a matching user name.
     - Returns true if the user doesn't exist.
 
 * Setting
-  * `name Input`
-    - User enters his/her name.
+  * `name Area`
+    - User can see his/her name.
   * `Email Input`
     - User enters his/her email.
   * `PW Input`
