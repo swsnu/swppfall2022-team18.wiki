@@ -488,14 +488,14 @@ All members are going to implement both frontend and backend - details for the i
 |3-1|Outfit|Displays popular outfits and outfit recommendation|4 days|Junyoung, Pyojin|Error while handling filters|
 |3-2|Sign up|Sign-up page for a user|1 day|Junkyoung| |
 |3-2|Settings|Settings page for a user|1 day|Junkyoung| |
-|3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days|| |
+|3-2|Home|Displays previews of `Closet page` and `Outfit page`|3 days|Junkyoung, Junyoung| |
 
 ### Backend
 | Sprint | Page | Description | Expected Duration | Assignee | Possible Risks |
 | :--: | -- | -- | :--: | :--: | -- |
 |2|Log In|Handle user log-in|2 days|Jaeyoung| |
-|3|Closet|Handle closet-related functions & data|7 days|| |
-|3|Outfit|Handle outfit-related functions & data|7 days||Error while handling filters|
+|3|Closet|Handle closet-related functions & data|7 days|Pyojin, Jaeyoung| |
+|3|Outfit|Handle outfit-related functions & data|7 days|Junyoung, Pyojin|Error while handling filters|
 
 
 ## Testing plan
