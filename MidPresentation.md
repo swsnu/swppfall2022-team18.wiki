@@ -1,6 +1,5 @@
 # Mid Presentation
 
-## Mid-Presentation
 Date : 11/9
 
 ## Presentation Structure
