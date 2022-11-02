@@ -1,6 +1,6 @@
 # Mid Presentation
 
-Date : 11/9
+  Date : 11/9
 
 ## Presentation Structure
 1. Intro (2 min)
@@ -41,4 +41,4 @@ Date : 11/9
 
 ## Future Plan
 
-Explain what will be implemented in the future.
+  Explain what will be implemented in the future.
