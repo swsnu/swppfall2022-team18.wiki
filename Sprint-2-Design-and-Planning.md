@@ -13,7 +13,8 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![erd 1028](https://user-images.githubusercontent.com/84242692/198563345-f27229dd-fbd7-465d-839c-6ad839772c2b.png)
+![ERD 1102](https://user-images.githubusercontent.com/84242692/199455723-03ef421a-d658-4ca9-9310-1e80af73c4d4.png)
+
 
 
  * User
@@ -26,36 +27,27 @@ Design and Planning Document
    * UserID PK int FK >- User.UserID
    * ClothID int FK >- UserCloth.ClothID 
 
- * Calendar
-   * UserID PK int FK >- User.UserID
-   * ClothID PK int FK >- UserCloth.ClothID 
-   * WearDate date
-
  * Outfit
    * OutfitID PK int
    * OutfitInfo varchar
    * Rank int
    * PurchaseLink varchar
    * ImageLink varchar
-   * TopID NULL int FK >- SampleCloth.ClothID
-   * BottomID NULL int FK >- SampleCloth.ClothID
-   * OuterID NULL int FK >- SampleCloth.ClothID
-   * Others NULL int FK >- SampleCloth.ClothID
+   * ClothID NULL int FK >- SampleCloth.ClothID
 
  * UserCloth
    * ClothID PK int
    * Name varchar(200)
    * ImageLink varchar
-   * LabelClass int FK >- ClassLabel.ClassID
    * LabelType int FK >- TypeLabel.TypeID
    * LabelColor int FK >- ColorLabel.ColorID
    * LabelPattern NULL int FK >- PatternLabel.PatternID
+   * WearDate NULL date
 
  * SampleCloth
    * ClothID PK int
    * Name varchar(200)
    * ImageLink varchar
-   * LabelClass int FK >- ClassLabel.ClassID
    * LabelType int FK >- TypeLabel.TypeID
    * LabelColor int FK >- ColorLabel.ColorID
    * LabelPattern NULL int FK >- PatternLabel.PatternID
@@ -63,18 +55,20 @@ Design and Planning Document
  * TypeLabel
    * TypeID PK int
    * Name varchar
-
- * ClassLabel
-   * ClassID PK int
-   * Name varchar
+   * UserClothID int FK >- UserCloth.ClothID
+   * SampleClothID int FK >- SampleCloth.ClothID
 
  * ColorLabel
    * ColorID PK int
    * Name varchar
+   * UserClothID int FK >- UserCloth.ClothID
+   * SampleClothID int FK >- SampleCloth.ClothID
 
  * PatternLabel
    * PatternID PK int
    * Name varchar
+   * UserClothID int FK >- UserCloth.ClothID
+   * SampleClothID int FK >- SampleCloth.ClothID
 
 ### Views
 **1. Closet Page (`/closet`)**
