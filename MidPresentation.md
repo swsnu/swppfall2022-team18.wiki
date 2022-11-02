@@ -15,16 +15,14 @@ Date : 11/9
 >   * explain how the database, backend, and frontend work.
 
 ## Live Demo
-> 1. Login Page
+> ### 1. Login Page
 >   * redirect to Signup page
 >   * authenticate
 >   * redirect to Home page
-
-> 2. SignUp Page
+> ### 2. SignUp Page
 >   * sign up
 >   * redirect Login page
-
-> 3. Home Page
+> ### 3. Home Page
 >   * redirect to Outfit Page
 >   * redirect to Closet Page
 >   * logout
@@ -32,12 +30,10 @@ Date : 11/9
 >   * show today's coordination image
 >   * show user's clothes
 >   * show various coordinations
-
-> 4. Outfit Page
+> ### 4. Outfit Page
 >   * redirect to Outfitdetail page
 >   * show coordination images
-
-> 5. Closet Page
+> ### 5. Closet Page
 >   * show user's clothes
 >   * add user's clothes
 
