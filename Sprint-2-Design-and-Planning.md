@@ -443,16 +443,16 @@ Design and Planning Document
 | API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
 |outfit/|get outfit list|X|X|X|
-|outfit/recommend|get list of outfits that are configurable by user's closet|X|X|X|
+|outfit/today/|get today's recommend outfit|X|X|X|
+|outfit/:id/|get outfit image and detail user clicked|X|X|X|
+|outfit/samplecloth/:id/|get data of clothes in outfit user clicked|X|X|X|
+|outfit/recommend/|get list of outfits that are configurable by user's closet|X|X|X|
 |outfit/havecloth|get list of outfits that user have one of the clothes in outfit|X|X|X|
-|outfit/class/:string|get list of outfits that have :string class label|X|X|X|
 |outfit/color/:string|get list of outfits that have :string color label|X|X|X|
 |outfit/type/:string|get list of outfits that have :string type label|X|X|X|
 |outfit/pattern/:string|get list of outfits that have :string pattern label|X|X|X|
 |outfit/multiplefiltered|get list of outfits that filtered by multiple filters|X|X|X|
-|outfit/:id|get outfit image and detail user clicked|X|X|X|
-|outfit/:id/cloth/:id|get data of clothes in outfit user clicked|X|X|X|
-|outfit/:id/cloth/:id/userhave|get list of user clothes that have same label with selected clothes|X|X|X|
+
 
 #### User
 | API | GET | POST | PUT | DELETE |
