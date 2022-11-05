@@ -442,16 +442,10 @@ Design and Planning Document
 #### Outfit
 | API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
-|outfit/|get outfit list|X|X|X|
+|outfit/|get all outfit list|get filtered outfit list|X|X|
 |outfit/today/|get today's recommend outfit|X|X|X|
-|outfit/:id/|get outfit image and detail user clicked|X|X|X|
-|outfit/samplecloth/:id/|get data of clothes in outfit user clicked|X|X|X|
-|outfit/recommend/|get list of outfits that are configurable by user's closet|X|X|X|
-|outfit/havecloth|get list of outfits that user have one of the clothes in outfit|X|X|X|
-|outfit/color/:string|get list of outfits that have :string color label|X|X|X|
-|outfit/type/:string|get list of outfits that have :string type label|X|X|X|
-|outfit/pattern/:string|get list of outfits that have :string pattern label|X|X|X|
-|outfit/multiplefiltered|get list of outfits that filtered by multiple filters|X|X|X|
+|outfit/:id/|get outfit data and sample clothes' data|X|X|X|
+|outfit/samplecloth/:id/|get selected sample cloth data and matched user cloth data|X|X|X|
 
 
 #### User
