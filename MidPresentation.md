@@ -11,7 +11,7 @@
 ## Intro
 
 1. Introduction to 'oOo' service
-   * indroduce what functions 'oOo' service provides and who should use our service. 
+   * indroduce what functions 'oOo' service provides. 
 2. Brief description of implementation
    * explain how the database, backend, and frontend work.
 
