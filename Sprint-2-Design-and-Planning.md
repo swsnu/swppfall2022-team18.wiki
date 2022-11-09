@@ -13,6 +13,8 @@ Design and Planning Document
 ## Design Details
 ### Model
 
+![db최최최종](https://user-images.githubusercontent.com/84242692/200761560-2a84dcd3-523e-4ffe-9616-2d315f392710.png)
+
 
  * User
    * UserID PK varchar
