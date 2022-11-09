@@ -18,13 +18,9 @@
 ## Live Demo
 
 1. Login Page
-   * redirect to Signup page
    * authenticate
    * redirect to Home page
-2. SignUp Page
-   * sign up
-   * redirect Login page
-3. Home Page
+2. Home Page
    * redirect to Outfit Page
    * redirect to Closet Page
    * logout
@@ -32,10 +28,10 @@
    * show today's coordination image
    * show user's clothes
    * show various coordinations
-4. Outfit Page
+3. Outfit Page
    * redirect to Outfitdetail page
    * show coordination images
-5. Closet Page
+4. Closet Page
    * show user's clothes
    * add user's clothes
 
