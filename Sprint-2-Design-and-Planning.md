@@ -13,7 +13,7 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![db최최최종](https://user-images.githubusercontent.com/84242692/200761560-2a84dcd3-523e-4ffe-9616-2d315f392710.png)
+![db 최최최최최최최최최최최최종](https://user-images.githubusercontent.com/84242692/200764155-f1003ed0-28b6-42a8-8207-08f952e14c8b.png)
 
 
  * User
@@ -23,7 +23,8 @@ Design and Planning Document
    * Email NULL varchar
 
  * Closet
-   * UserID PK int FK >- User.UserID
+   * ClosetID PK int
+   * UserID int FK >- User.UserID
 
  * Outfit
    * OutfitID PK int
@@ -36,11 +37,13 @@ Design and Planning Document
 
  * UserCloth
    * Cloth_num PK int
+   * ClosetID int FK >- Closet.ClosetID
    * Name varchar(200)
    * ImageLink varchar
    * Type varchar
    * Color varchar
    * Pattern varchar
+   * Class varchar
    * LabelSet int FK >- LabelSet.LabelSetID
    * WearDate NULL date
    * ImageID int
@@ -50,13 +53,17 @@ Design and Planning Document
    * Name varchar(200)
    * ImageLink varchar
    * Type varchar
+   * Class varchar
    * Color varchar
    * Pattern varchar
    * LabelSet int FK >- LabelSet.LabelSetID
    * WearDate NULL date
    * ImageID int
+   * OutfitID PK int FK >- Outfit.OutfitID
 
  * LabelSet
+   * LabelSetID PK int
+   * Class varchar
    * Type varchar
    * Color varchar
    * Pattern varchar
