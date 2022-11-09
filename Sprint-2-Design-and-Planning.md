@@ -13,9 +13,6 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![ERD 1102](https://user-images.githubusercontent.com/84242692/199455723-03ef421a-d658-4ca9-9310-1e80af73c4d4.png)
-
-
 
  * User
    * UserID PK varchar
@@ -25,50 +22,42 @@ Design and Planning Document
 
  * Closet
    * UserID PK int FK >- User.UserID
-   * ClothID int FK >- UserCloth.ClothID 
 
  * Outfit
    * OutfitID PK int
    * OutfitInfo varchar
-   * Rank int
+   * Popularity int
    * PurchaseLink varchar
    * ImageLink varchar
+   * ImageID int
    * ClothID NULL int FK >- SampleCloth.ClothID
 
  * UserCloth
-   * ClothID PK int
+   * Cloth_num PK int
    * Name varchar(200)
    * ImageLink varchar
-   * LabelType int FK >- TypeLabel.TypeID
-   * LabelColor int FK >- ColorLabel.ColorID
-   * LabelPattern NULL int FK >- PatternLabel.PatternID
+   * Type varchar
+   * Color varchar
+   * Pattern varchar
+   * LabelSet int FK >- LabelSet.LabelSetID
    * WearDate NULL date
+   * ImageID int
 
  * SampleCloth
-   * ClothID PK int
+   * Cloth_num PK int
    * Name varchar(200)
    * ImageLink varchar
-   * LabelType int FK >- TypeLabel.TypeID
-   * LabelColor int FK >- ColorLabel.ColorID
-   * LabelPattern NULL int FK >- PatternLabel.PatternID
+   * Type varchar
+   * Color varchar
+   * Pattern varchar
+   * LabelSet int FK >- LabelSet.LabelSetID
+   * WearDate NULL date
+   * ImageID int
 
- * TypeLabel
-   * TypeID PK int
-   * Name varchar
-   * UserClothID int FK >- UserCloth.ClothID
-   * SampleClothID int FK >- SampleCloth.ClothID
-
- * ColorLabel
-   * ColorID PK int
-   * Name varchar
-   * UserClothID int FK >- UserCloth.ClothID
-   * SampleClothID int FK >- SampleCloth.ClothID
-
- * PatternLabel
-   * PatternID PK int
-   * Name varchar
-   * UserClothID int FK >- UserCloth.ClothID
-   * SampleClothID int FK >- SampleCloth.ClothID
+ * LabelSet
+   * Type varchar
+   * Color varchar
+   * Pattern varchar
 
 ### Views
 **1. Closet Page (`/closet`)**
