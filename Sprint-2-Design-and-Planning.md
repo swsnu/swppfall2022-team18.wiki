@@ -319,117 +319,133 @@ Design and Planning Document
 
 #### Component
 * Header
-  - `Text`
-    - Text of our survice name 'oOo'
-  * `clickHeaderHandler()`
-    * This method will be called when the user clicks the text of Header
-    * Move to Home Page ('/Home')
-  * `clickInfoHandler()`
-    * This method will be called when the user clicks the '내 정보' button
-    * Move to Setting Page ('/Setting')
-  * `clickLogOutHandler()`
-    * This method will be called when the user clicks the '로그아웃' button
-    * Move to first page ('Signin/up')
+  - `header Text`
+    - Logo of our service 'oOo'
+    - Connected to `clickHeaderHandler()` which makes user move to Home Page ('/Home')
+  * `info Button`
+    * Connected to `clickInfoHandler()` which makes user move to Setting Page ('/Setting')
+  * `logout Button`
+    * Connected to `clickLogOutHandler()` which makes user sign out and move to first page ('Signin/up')
 
 * ClosetItem
-  - `Image`
-    - Image of Outfit
-  - `Label`
-    - Labels of Outfit
+  - `Cloth Image`
+    - Image of userCloth
   * `clickClothDetailPopupHandler()`
-    * This method will be called when the user clicks the photo of the cloth
-    * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
+    * This method is called when the user clicks the `Cloth Image`
+    * `ClothDetailModal` will pop up
+  * `clickClothDetailPopupCloseHandler()`
+    * This method is called when the user clicks the close button in `ClothDetailModal`
  
-* Cloth Detail
+* ClothDetailModal
   * `Image`
-    * Cloth images that user added
+    * image of selected userCloth
   * `Label`
-    * Cloth labels
+    * labels of selected userCloth
+  * `Calendar`
+    * Calendar that shows the worn date log
   * `clickDeleteClothHandler()`
-    * This method will be called when the user clicks the ‘Delete’ button
-    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and Closet Page will be refreshed
+    * This method is called when the user clicks the ‘Delete’ button
+    * `ClothDetailModal` will be closed and `Closet` Page will be refreshed
   * `clickMoveToRecommendedStyleHandler()`
-    * This method will be called when the user clicks the ‘Recommended Style’ button
-    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and the user will be moved to Outfit Page
-  * `clickClothDetailCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Cloth Detail Pop-up Page will be closed
- 
-* Add Cloth Modal
+    * This method is called when the user clicks the ‘Get Recommendation’ button
+    * User will be moved to `Outfit` Page
+  * `clickEditClothHandler()`
+    * This method is called when the user finished editing and clicked 'finish edit' button.
+    * Save the set data in edit mode.
+    * Update the data of selected userCloth in DB.
+  * `setWearDateHandler(clickedDate : any)`
+    * This method is called when the user clicks a date in calendar.
+    * set `AddOrDelete : boolean` state to true or false.
+  * `clickSaveWearDateHandler(addOrDelete: boolean)`
+    * This method is called when the user clicks '입은 날짜 추가하기' button or '입은 날짜 삭제하기' button.
+    * Update the worn date log of selected userCloth in DB.
+  * `clickTypeOptionHandler()`
+    * This method is called when the user selected type label in `TypeFilter` in edit mode.
+    * Set type of selected userCloth.
+  * `clickColorOptionHandler()`
+    * This method is called when the user selected color label in `ColorFilter` in edit mode.
+    * Set color of selected usercloth.
+  * `clickPatternOptionHandler()`
+    * This method is called when the user selected pattern label in `PatternFilter` in edit mode.
+    * Set pattern of selected userCloth.
+  
+* AddClothModal
   * `Image`
-    * User can add cloth image
-  * `Label`
-    * If ML model can classify cloth label with reasonable accuracy, automatically labeled / else, user can input cloth labels
+    * Image of cloth user puts in
+  * `Upload Cloth` button
+    * Upload button to find cloth image in user's local PC.
+  * `Meta Type Select` Option
+    * Select options for metaType of userCloth
+  * `clickMetaTypeOptionHandler()`
+    * This method is called when the user selected metaType of uploaded cloth.
+    * `TypeFilter` modal's options are changed into chosen metaType.
   * `clickAddClothHandler()`
-    * This method will be called when the user clicks the ‘Add’ button
-    * Add Cloth Pop-up Page (`/closet/add`) will be closed and Closet Page will be refreshed
-  * `clickAddClothCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Add Cloth Pop-up Page will be closed
+    * This method is called when the user clicked 'create' button.
+    * If the user uploaded image and selected every labels, new userCloth is created in DB and `AddClothModal` closed.
+  * `saveFileImage()`
+    * This method is called when the user selected image of cloth in user's local PC.
+    * Save image and call api `model/` to classify color label by ML model.
+  * `clickTypeOptionHandler()`
+    * This method is called when the user selected type label in `TypeFilter` in edit mode.
+    * Set type of selected userCloth.
+  * `clickColorOptionHandler()`
+    * This method is called when the user selected color label in `ColorFilter` in edit mode.
+    * Set color of selected userCloth.
+  * `clickPatternOptionHandler()`
+    * This method is called when the user selected pattern label in `PatternFilter` in edit mode.
+    * Set pattern of selected userCloth.
 
 - OutfitPreview
   - `Image`
     - Image of Outfit
-  - `Label`
-    - Labels of Outfit
-  - `clickOutfitDetailHandler()`
-    - This method will be called when the user clicks the image of the outfit
-    - Move to Outfit Detail Page (`outfit/:id`)
-
+    - Connected to `clickOutfitDetailHandler()` which makes user move to `Outfit Detail` page (`outfit/:id`).
+  - `Info`
+    - Information of Outfit
+    
 - SampleClothModal
   - `Image`
-    - Image of selected clothes in outfit
-  - `userImage`
-    - Image of clothes with same label that user has
+    - Image of selected sampleCloth
   - `Label`
-    - Label of selected clothes in outfit
+    - Label of selected SampleCloth
   - `clickPurchaseHandler()`
     - This method will be called when the user clicks `Purchase Link` button
     - Move to external shopping mall site
-  * `clickOutfitClothDetailCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Cloth Detail Pop-up Page will be closed
 
-- OutfitFilter
-  - `Chosen label`
-    - Selected filter labels
-  - `clickClassCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Class` button
-    - Show list of Clothes class button
-  - `clickClassLabelHandler()`
-    - This method will be called when the user clicks one of the `Class label` button
-    - Page refreshed and display updated `Chosen label`
+- FilterModal
+  * `Meta Type Select` option
+    * Select options for metaType
+  * `clickMetaTypeOptionHandler()`
+    * This method is called when the user selected metaType
+    * `TypeFilter` modal's options are changed into chosen metaType.
+  * `TypeFilter`
+  * `ColorFilter`
+  * `PatternFilter`
+  * `clickTypeOptionHandler()`
+    * This method is called when the user selected type label in `TypeFilter`
+    * Set type label of `FilterModal`
+  * `clickColorOptionHandler()`
+    * This method is called when the user selected color label in `ColorFilter`
+    * Set color label of `FilterModal`
+  * `clickPatternOptionHandler()`
+    * This method is called when the user selected pattern label in `PatternFilter`
+    * Set pattern label of `FilterModal`
+  - `Done` button
+    - Connected to `clickFilterConfirmHandler()` which sets filter in `Outfit` page (`outfit/`).
 
-  - `clickTypeCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Type` button
-    - Show list of Clothes type button
-  - `clickTypeLabelHandler()`
-    - This method will be called when the user clicks one of the `Type label` button
-    - Page refreshed and display updated `Chosen label`
+- TypeFilter
+  - `Type Select` Option
+    - Select options for type of cloth
+    - Connected to `clickTypeOptionHandler()` which sets type label.
 
-  - `clickColorCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Color` button
-    - Show list of Clothes color button
-  - `clickColorLabelHandler()`
-    - This method will be called when the user clicks one of the `Color label` button
-    - Page refreshed and display updated `Chosen label`
+- ColorFilter
+  - `Color Select` Option
+    - Select options for color of cloth
+    - Connected to `clickColorOptionHandler()` which sets color label.
 
-  - `clickPatternCategoryHandler()`
-    - This method will be called when the user clicks the `Clothes Pattern` button
-    - Show list of Clothes pattern button
-  - `clickPatternLabelHandler()`
-    - This method will be called when the user clicks one of the `Pattern label` button
-    - Page refreshed and display updated `Chosen label`
-    
-  - `clickFilterCancelHandler()`
-    - This method will be called when the user clicks the `Cancel` button
-    - Outfit Filter Setting Pop-up Page will be closed
-    
-  - `clickFilterConfirmHandler()`
-    - This method will be called when the user clicks the `Confirm` button
-    - Outfit Filter Setting Pop-up Page will be closed
-    - Call api to get filtered list of outfits
-    - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
+- PatternFilter
+  - `Pattern Select` Option
+    - Select options for pattern of cloth
+    - Connected to `clickPatternOptionHandler()` which sets pattern label.
 
 #### Frontend Relation
 ![FrontendRelation_2](https://user-images.githubusercontent.com/50572383/198072382-c0d8ec8e-2a6f-41c9-8f09-1c343d94083c.png)
