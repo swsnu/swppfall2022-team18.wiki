@@ -1,12 +1,11 @@
 # oOo (recOmmend yOur Outfit)
 Design and Planning Document
 
-12/16/2022, version 1.2
+10/21/2022, version 1.0
 
 ## Document Revision History
 - **Rev. 1.0** 2022-10-21 - initial version
 - **Rev. 1.1** 2022-10-26 - add ERD, fix frontend design, backend design
-- **Rev. 1.2** 2022-12-16 - fix frontend, backend design
 
 ## System Architecture
 
@@ -68,95 +67,109 @@ Design and Planning Document
 ### Views
 **1. Closet Page (`/closet`)**
 * Display all the clothes and labels user uploaded
-* By clicking the ‘Add’ button, a new window that users can upload their new clothes pops up.
+* By select filter of cloth class, user can see only the top, bottom or outer clothes.
+* By clicking the ‘Add’ button, a modal page that users can upload their new clothes pops up.
   * Move to **2. Add Cloth Pop-up Page (`/closet/add`)**
-* By clicking the cloth image, a new window that shows the details of the cloth pops up.
+* By clicking the cloth image, a modal page that shows the details of the cloth pops up.
   * Move to **Cloth Detail Pop-up Page (`/closet/:id`)**
+* Header is displayed.
+  * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
 
-**2. Add Cloth Pop-up Page (`/closet/add`)**
+**2. Add Cloth Pop-up
 * User can add new cloth and label into ‘Closet’ page
 * By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
-  * Label of the image is set either by ML model that classifies the cloth type and color, or user can hard input the label on their own
+  * For the color label, color label of the image is set either by ML model that classifies color or user can select the color label on their own
+  * For the type and pattern lable, user can select cloth's labels
   * When both the cloth image and label is set -> ‘Add’ button is enabled
-* By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the photo of the cloth he/she uploaded
+* By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the outfit list filtered to class of the cloth he/she uploaded
 * By clicking 'Cancel' button -> pop-up window closed
 
-**3. Cloth Detail Pop-up Page (`/closet/:id`)**
-* User can see cloth image and detail, get style recommendation and delete the cloth
-* Cloth image and detail is displayed
-* Calender is displayed and user can record when they wear the cloth
-* By clicking the ‘Delete’ button, user can delete the cloth he/she chose
-* By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
-* By clicking 'Cancel' button -> pop-up window closed
+**3. Cloth Detail Pop-up
+* Cloth image and types are displayed
+* User can see get recommendation button, edit button, delete button and cancle button.
+  * By clicking the ‘Delete’ button, user can delete the cloth he/she chose.
+  * By clicking the ‘Recommended Styles’ button, the user is moved to ‘Outfit Page (`/outfit`)’. Label information is sent so that the filter in ‘Outfit Page’ can be automatically set.
+  * By clicking 'Cancel' button, pop-up window closed
+* Calender is displayed
+* If user selects the date in calender, 'add date' button or 'delete worn date' button is displayed.
+  * user can record the date when they wear the cloth by select the date and click the 'add date' button.
+  * user can delete the date in worn date log by select the date and click the 'delete worn date' button. 
 
 **4. Outfit Page (`/outfit`)**
 - Display all the outfits sorted by popularity
+- User can see 'userHave', 'recommend', 'set Filter' and 'reset' button.
 - By clicking the image of outfit in list
   - move to 6. Outfit Detail page
 - By clicking 'Add Label Filter' button
-  - move to 5. Outfit Filter Setting Pop-up Page
-- By clicking 'Including My clothes' button
-  - 'Including My Clothes' filter set and page refreshed.
-- By clicking 'Configurable by my Closet' button
-  - 'Configurable by my Closet' filter set and page refreshed.
-- By clicking 'Delete All filter' button
+  - move to 5. The modal 'Outfit Filter Setting' pops up. 
+  - If some labels are set, labels and erase button for each label are displayed.
+  - If user clicks erase button for label, selected label is removes from current filter.
+- By clicking 'userHave' button
+  - 'userHave' filter set and page refreshed.
+- By clicking 'recommend' button
+  - 'recommend' filter set and page refreshed.
+- By clicking 'reset' button
   - All set filter removes
+* Header is displayed.
+  * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
   
-**5. Outfit Filter Setting Pop-up Page(`/outfit/filter`)**
-- Display categories of filter button
-  - 'Clothes type' button, Clothes Color button, Clothes pattern button, Clothes class button
-- By clicking one of the category of filter button
-  - Display list of labels of that category
-- By clicking one of the label
-  - page refresh and display chosen label
-- If user choose labels and click 'Confirm' button
-  - pop-up window is closed, filter applied
-- By clicking 'Cancel' button -> pop-up window is closed
+**5. Outfit Filter Setting Pop-up
+- Display 'MetaType', 'Type', 'Color' and 'Pattern' options.
+  - User can select labels in each categories.
+  - By setting 'MetaType' category, 'Type' category's data changed to the specific type of class in that meta type.
+- User can see 'Confirm' and 'Cancel' Button
+  - If user chooses labels and clicks 'Confirm' button, pop-up window is closed, filter applied
+  - If user clicks 'Cancel' button, pop-up window is closed
 
 **6. Outfit Detail Page (`/outfit/:id`)**
-- Display detail information of selected outfit and the list of clothes that are included in outfit
-- By clicking image of clothes
-  - Move to 7. Outfit Clothes Pop-up Page
-- By clicking 'Purchase Link' button
-  - move to Shopping mall page outside
+- Display data of selected outfit and the list of samplecloth images that are included in outfit
+  - By clicking image of clothes, move to 7. A modal for Sample Cloth pops up.  
+- 'Purchase Link' button is displayed.
+  - By clicking 'Purchase Link' button, redirect to the shopping mall page for outfit outside our service.
+* Header is displayed.
+  * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
 
-**7. Outfit clothes Pop-up Page (`/outfit/:id/cloth/:id`)**
-- Display detail information of selected clothes
-- By clicking 'Close 'button'-> pop-up window is closed.
-- If user have clothes with same label, display user's clothes
-- Is user don't have clothes with same label, display 'Purchase Link' Button
-- By clicking 'Purchase Link' button
-  - move to Shopping mall page outside
+**7. Sample Cloth Pop-up
+- Display image and label of selected samplecloth
+- 'Purchase button' and 'close' button are displayed.
+  - By clicking 'Close 'button', pop-up window is closed.
+  - By clicking 'Purchase Link' button, redirect to the shopping mall page for cloth outside our service.
 
 **8. Login Page (`/login`)**
-  * User can log in and access `Sign Up` Page (`/signup`).
-  * By clicking `Sign Up` button, user can access `Sign Up` Page (`/signup`).
-  * When the user enters the name and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
+* User can log in and access `Sign Up` Page (`/signup`).
+  * By clicking `Sign Up` button, move to **9. SingUp Page (`/signup`)**
   * When the user enters the name and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
   * If there is no user whose name and password match, the letter "name or password does not match" appears under the password input area.
 
 **9. SignUp Page (`/signup`)**
-  * If the user enters name, password, and password confirmation and presses `Sign Up` button, you can sign up.
+* If the user enters name, password, and password confirmation and presses `Sign Up` button, you can sign up.
   * If the name already exists, the letter "The name already exists" appears under the PW confirmation area, and the user cannot sign up.
   * If the PW input and PW confirmation input are not the same, the letter 'Password does not match' appears at the bottom of the PW confirmation area and cannot sign up.
   * If the subscription is successful, the user is moved to `Login` page (`/login`) with a pop-up stating that the subscription was successful.
 
 **10. Home Page (`/home`)**
-  * There is a closet preview window, and the user can see three photos of clothes the user have registered in the closet.
-  * The user can access `Closet` page (`/closet`) by pressing `More` button in the closet preview window.
-  * In today's coordination window, the user can see a picture of coordination and coordination information.
-  * Press `Wear` button in today's coordination window, the data of date is recorded.
-  * The user can see photos of popular coordinators and information on coordinators in the Popular Coordinators window.
-  * Tap the popular coordinator picture to go to `Outfit Detail` Page (`/outfit/:id`).
-  * Press `More` button in the Popular Coordinator window to go to `Outfit` Page (`/outfit`).
-  * Press `My information` button to go to `Setting` page (`/setting`).
-  * Press `Logout` button to go to `Login` page (`/login`) and logout.
+* Closet preview window is displayed.
+  * User can see three photos of clothes the user have uploaded in the closet.
+  * User can access **1. 'Closet' page (`/closet`) by pressing `More` button in the closet preview window.
+* Today's outfit window is displayed.  
+  * User can see a picture of recommended outfit and detailed information of outfit.
+  * Press `Wear` button in today's outfit window, the data of worn date is recorded.
+* Popular Outfit window is displayed.
+  * User can see the list of image and info of popular outfits.
+  * By clicking the image of outfit, move to **6. `Outfit Detail` Page (`/outfit/:id`).
+  * My clicking `More` button, move to **4.`Outfit` Page (`/outfit`).
+* Header is displayed.
+  * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
 
 **11. Setting Page (`/setting`)**
-  * The user can modify his/her name, email, and password.
+* The user can modify his/her name, email, and password.
   * When modifying a password, the password and password confirmation input values must be the same.
   * The user can withdraw through `Withdrawal` button.
-  * The modified information is saved through `Save` button and moved to `Home` page (`/home`).
+  * The modified information is saved through `Save` button and moved to **10. `Home` page (`/home`).
 
 ### Frontend Design
 
