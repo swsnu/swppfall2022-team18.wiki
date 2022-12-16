@@ -75,8 +75,8 @@ Design and Planning Document
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
   * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
-
-**2. Add Cloth Pop-up
+  
+**2. Add Cloth Pop-up**
 * User can add new cloth and label into ‘Closet’ page
 * By clicking ‘Upload’ button, user can upload a cloth image and see the preview image
   * For the color label, color label of the image is set either by ML model that classifies color or user can select the color label on their own
@@ -85,7 +85,7 @@ Design and Planning Document
 * By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the outfit list filtered to class of the cloth he/she uploaded
 * By clicking 'Cancel' button -> pop-up window closed  
 
-**3. Cloth Detail Pop-up
+**3. Cloth Detail Pop-up**
 * Cloth image and types are displayed
 * User can see get recommendation button, edit button, delete button and cancle button.
   * By clicking the ‘Delete’ button, user can delete the cloth he/she chose.
@@ -114,8 +114,8 @@ Design and Planning Document
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
   * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
-  
-**5. Outfit Filter Setting Pop-up
+
+**5. Outfit Filter Setting Pop-up**
 - Display 'MetaType', 'Type', 'Color' and 'Pattern' options.
   - User can select labels in each categories.
   - By setting 'MetaType' category, 'Type' category's data changed to the specific type of class in that meta type.
@@ -132,7 +132,7 @@ Design and Planning Document
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
   * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
 
-**7. Sample Cloth Pop-up
+**7. Sample Cloth Pop-up**
 - Display image and label of selected samplecloth
 - 'Purchase button' and 'close' button are displayed.
   - By clicking 'Close 'button', pop-up window is closed.
