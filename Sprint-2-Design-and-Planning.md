@@ -74,7 +74,7 @@ Design and Planning Document
   * Move to **Cloth Detail Pop-up Page (`/closet/:id`)**
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
-  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
 
 **2. Add Cloth Pop-up
 * User can add new cloth and label into ‘Closet’ page
@@ -83,7 +83,7 @@ Design and Planning Document
   * For the type and pattern lable, user can select cloth's labels
   * When both the cloth image and label is set -> ‘Add’ button is enabled
 * By clicking ‘Add’ button, pop-up window is closed and closet page is refreshed, and user can see the outfit list filtered to class of the cloth he/she uploaded
-* By clicking 'Cancel' button -> pop-up window closed
+* By clicking 'Cancel' button -> pop-up window closed  
 
 **3. Cloth Detail Pop-up
 * Cloth image and types are displayed
@@ -94,7 +94,7 @@ Design and Planning Document
 * Calender is displayed
 * If user selects the date in calender, 'add date' button or 'delete worn date' button is displayed.
   * user can record the date when they wear the cloth by select the date and click the 'add date' button.
-  * user can delete the date in worn date log by select the date and click the 'delete worn date' button. 
+  * user can delete the date in worn date log by select the date and click the 'delete worn date' button.   
 
 **4. Outfit Page (`/outfit`)**
 - Display all the outfits sorted by popularity
@@ -113,7 +113,7 @@ Design and Planning Document
   - All set filter removes
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
-  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
   
 **5. Outfit Filter Setting Pop-up
 - Display 'MetaType', 'Type', 'Color' and 'Pattern' options.
@@ -121,7 +121,7 @@ Design and Planning Document
   - By setting 'MetaType' category, 'Type' category's data changed to the specific type of class in that meta type.
 - User can see 'Confirm' and 'Cancel' Button
   - If user chooses labels and clicks 'Confirm' button, pop-up window is closed, filter applied
-  - If user clicks 'Cancel' button, pop-up window is closed
+  - If user clicks 'Cancel' button, pop-up window is closed  
 
 **6. Outfit Detail Page (`/outfit/:id`)**
 - Display data of selected outfit and the list of samplecloth images that are included in outfit
@@ -130,25 +130,25 @@ Design and Planning Document
   - By clicking 'Purchase Link' button, redirect to the shopping mall page for outfit outside our service.
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
-  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
 
 **7. Sample Cloth Pop-up
 - Display image and label of selected samplecloth
 - 'Purchase button' and 'close' button are displayed.
   - By clicking 'Close 'button', pop-up window is closed.
-  - By clicking 'Purchase Link' button, redirect to the shopping mall page for cloth outside our service.
+  - By clicking 'Purchase Link' button, redirect to the shopping mall page for cloth outside our service.  
 
 **8. Login Page (`/login`)**
 * User can log in and access `Sign Up` Page (`/signup`).
   * By clicking `Sign Up` button, move to **9. SingUp Page (`/signup`)**
   * When the user enters the name and password and presses `Sign In` button, the user is moved to `Home` page (`/home`).
-  * If there is no user whose name and password match, the letter "name or password does not match" appears under the password input area.
+  * If there is no user whose name and password match, the letter "name or password does not match" appears under the password input area.  
 
 **9. SignUp Page (`/signup`)**
 * If the user enters name, password, and password confirmation and presses `Sign Up` button, you can sign up.
   * If the name already exists, the letter "The name already exists" appears under the PW confirmation area, and the user cannot sign up.
   * If the PW input and PW confirmation input are not the same, the letter 'Password does not match' appears at the bottom of the PW confirmation area and cannot sign up.
-  * If the subscription is successful, the user is moved to `Login` page (`/login`) with a pop-up stating that the subscription was successful.
+  * If the subscription is successful, the user is moved to `Login` page (`/login`) with a pop-up stating that the subscription was successful.  
 
 **10. Home Page (`/home`)**
 * Closet preview window is displayed.
@@ -163,13 +163,13 @@ Design and Planning Document
   * My clicking `More` button, move to **4.`Outfit` Page (`/outfit`).
 * Header is displayed.
   * By clicking `My information` button, move to **11. `Setting` page (`/setting`).
-  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.
+  * By clicking `Logout` button, move to **8.`Login` page (`/login`) and logout.  
 
 **11. Setting Page (`/setting`)**
 * The user can modify his/her name, email, and password.
   * When modifying a password, the password and password confirmation input values must be the same.
   * The user can withdraw through `Withdrawal` button.
-  * The modified information is saved through `Save` button and moved to **10. `Home` page (`/home`).
+  * The modified information is saved through `Save` button and moved to **10. `Home` page (`/home`).  
 
 ### Frontend Design
 
