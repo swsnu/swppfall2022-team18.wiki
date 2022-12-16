@@ -17,56 +17,52 @@ Design and Planning Document
 
 
  * User
-   * UserID PK varchar
-   * Name varchar
-   * PW varchar
-   * Email NULL varchar
+   * ID PK varchar
+   * username varchar
+   * password varchar
 
  * Closet
-   * ClosetID PK int
-   * UserID int FK >- User.UserID
+   * ID PK int
+   * user int FK >- User.ID
 
  * Outfit
-   * OutfitID PK int
-   * OutfitInfo varchar
-   * Popularity int
-   * PurchaseLink varchar
-   * ImageLink varchar
-   * ImageID int
-   * ClothID NULL int FK >- SampleCloth.ClothID
+   * ID PK int
+   * outfit_name varchar
+   * outfit_info varchar
+   * popularity int
+   * purchase_link varchar
+   * image  imageField
+   * image_link varchar
+   * sample_cloth int FK >- SampleCloth.ID
 
  * UserCloth
-   * Cloth_num PK int
-   * ClosetID int FK >- Closet.ClosetID
-   * Name varchar(200)
-   * ImageLink varchar
-   * Type varchar
-   * Color varchar
-   * Pattern varchar
-   * Class varchar
-   * LabelSet int FK >- LabelSet.LabelSetID
-   * WearDate NULL date
-   * ImageID int
+   * ID PK int
+   * closet int FK >- Closet.ID
+   * name varchar
+   * image  imageField
+   * image_link varchar
+   * type varchar
+   * color varchar
+   * pattern varchar
+   * label_set int FK >- LabelSet.ID
+   * dates text
 
  * SampleCloth
-   * Cloth_num PK int
-   * Name varchar(200)
-   * ImageLink varchar
-   * Type varchar
-   * Class varchar
-   * Color varchar
-   * Pattern varchar
-   * LabelSet int FK >- LabelSet.LabelSetID
-   * WearDate NULL date
-   * ImageID int
-   * OutfitID PK int FK >- Outfit.OutfitID
+   * ID PK int
+   * name varchar(200)
+   * image  imageField
+   * image_link varchar
+   * type varchar
+   * color varchar
+   * pattern varchar
+   * label_set int FK >- LabelSet.ID
+   * outfit int FK >- Outfit.ID
 
  * LabelSet
-   * LabelSetID PK int
-   * Class varchar
-   * Type varchar
-   * Color varchar
-   * Pattern varchar
+   * ID PK int
+   * type varchar
+   * color varchar
+   * pattern varchar
 
 ### Views
 **1. Closet Page (`/closet`)**
@@ -431,9 +427,8 @@ Design and Planning Document
 
 | API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
-|closet/|Get clothes list user uploaded|X|X|X|
-|closet/add|X|Add new cloth|X|X|
-|closet/:id|Get cloth image and detail user clicked|Post data on when user wore the cloth|Edit cloth user chose|Delete cloth user chose|
+|closet/|Get clothes list user uploaded|Upload new usercloth|X|X|
+|closet/:id/|Get usercloth by id|Update wear date log of selected usercloth|Edit labels of selected usercloth|Delete selected usercloth|
 
 
 
@@ -442,18 +437,23 @@ Design and Planning Document
 |------|------|------|------|------|
 |outfit/|get all outfit list|get filtered outfit list|X|X|
 |outfit/today/|get today's recommend outfit|X|X|X|
-|outfit/:id/|get outfit data and sample clothes' data|X|X|X|
-|outfit/samplecloth/:id/|get selected sample cloth data and matched user cloth data|X|X|X|
+|outfit/:id/|get selected outfit and sampleclothes included|X|X|X|
+|outfit/samplecloth/:id/|get selected samplecloth and matched usercloth|X|X|X|
 
 
 #### User
 | API | GET | POST | PUT | DELETE |
 |------|------|------|------|------|
-|user/|get user list|X|X|X|
-|user/:id|get user info (id, name, password, email)|create user|edit user info|delete user|
-|user/login/|X|login user|X|X|
-|user/logout/|X|logout user|X|X|
+|user/info/|Get user info (username)|X|Edit user info (password)|Delete user|
+|user/signin/|X|Login user|X|X|
+|user/signup/|X|Signup user|X|X|
+|user/signout/|X|Logout user|X|X|
+|user/token//|Get csrf token|X|X|X|
 
+#### Model
+| API | GET | POST | PUT | DELETE |
+|------|------|------|------|------|
+|model/|X|Get color label of the image by using ML model|X|X|
 
 ## Implementation Plan
 Our service provides users to upload their clothes in the online closet and to get recommendation of the outfit based on the cloth user chose. Thus `Closet page` and `Outfit page` are key features of our service to achieve our service's goal. As these pages have to handle many functions user can do inside, our team planned to separated these pages into several components in a software development aspect, and treat as key features to implement.
