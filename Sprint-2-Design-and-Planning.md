@@ -1,7 +1,6 @@
 # oOo (recOmmend yOur Outfit)
 Design and Planning Document
 
-10/21/2022, version 1.0
 12/16/2022, version 1.2
 
 ## Document Revision History
