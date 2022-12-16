@@ -182,38 +182,12 @@ Design and Planning Document
   * `Title`
     * Text data that shows user entered closet page
   * `ClosetItem`
+  * `add-cloth-button`
   * `clickAddClothPopupHandler()`
     * This method will be called when the user clicks the 'Add’ button
     * Add Cloth Pop-up Page (`/closet/add`) will pop up
 
-* Add Cloth
-  * `Image`
-    * User can add cloth image
-  * `Label`
-    * If ML model can classify cloth label with reasonable accuracy, automatically labeled / else, user can input cloth labels
-  * `clickAddClothHandler()`
-    * This method will be called when the user clicks the ‘Add’ button
-    * Add Cloth Pop-up Page (`/closet/add`) will be closed and Closet Page will be refreshed
-  * `clickAddClothCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Add Cloth Pop-up Page will be closed
-
-* Cloth Detail
-  * `Image`
-    * Cloth images that user added
-  * `Label`
-    * Cloth labels
-  * `clickDeleteClothHandler()`
-    * This method will be called when the user clicks the ‘Delete’ button
-    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and Closet Page will be refreshed
-  * `clickMoveToRecommendedStyleHandler()`
-    * This method will be called when the user clicks the ‘Recommended Style’ button
-    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and the user will be moved to Outfit Page
-  * `clickClothDetailCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Cloth Detail Pop-up Page will be closed
-
-- OutfitList
+- Outfit
   - `Title`
     - Text data that shows user entered outfit page
   - `Outfit Preview`
@@ -253,19 +227,7 @@ Design and Planning Document
     * This method will be called when the user clicks the `Cancel` button
     * Cloth Detail Pop-up Page will be closed
 
-- OutfitClothDetail
-  - `Image`
-    - Image of selected clothes in outfit
-  - `userImage`
-    - Image of clothes with same label that user has
-  - `Label`
-    - Label of selected clothes in outfit
-  - `clickPurchaseHandler()`
-    - This method will be called when the user clicks `Purchase Link` button
-    - Move to external shopping mall site
-  * `clickOutfitClothDetailCancelHandler()`
-    * This method will be called when the user clicks the `Cancel` button
-    * Cloth Detail Pop-up Page will be closed
+
 
 * Login
   * `Name Input`
@@ -377,6 +339,33 @@ Design and Planning Document
   * `clickClothDetailPopupHandler()`
     * This method will be called when the user clicks the photo of the cloth
     * Cloth Detail Pop-up Page (`/closet/:id`) will pop up
+ 
+* Cloth Detail
+  * `Image`
+    * Cloth images that user added
+  * `Label`
+    * Cloth labels
+  * `clickDeleteClothHandler()`
+    * This method will be called when the user clicks the ‘Delete’ button
+    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and Closet Page will be refreshed
+  * `clickMoveToRecommendedStyleHandler()`
+    * This method will be called when the user clicks the ‘Recommended Style’ button
+    * Cloth Detail Pop-up Page (`/closet/:id`) will be closed and the user will be moved to Outfit Page
+  * `clickClothDetailCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Cloth Detail Pop-up Page will be closed
+ 
+* Add Cloth Modal
+  * `Image`
+    * User can add cloth image
+  * `Label`
+    * If ML model can classify cloth label with reasonable accuracy, automatically labeled / else, user can input cloth labels
+  * `clickAddClothHandler()`
+    * This method will be called when the user clicks the ‘Add’ button
+    * Add Cloth Pop-up Page (`/closet/add`) will be closed and Closet Page will be refreshed
+  * `clickAddClothCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Add Cloth Pop-up Page will be closed
 
 - OutfitPreview
   - `Image`
@@ -386,6 +375,20 @@ Design and Planning Document
   - `clickOutfitDetailHandler()`
     - This method will be called when the user clicks the image of the outfit
     - Move to Outfit Detail Page (`outfit/:id`)
+
+- SampleClothModal
+  - `Image`
+    - Image of selected clothes in outfit
+  - `userImage`
+    - Image of clothes with same label that user has
+  - `Label`
+    - Label of selected clothes in outfit
+  - `clickPurchaseHandler()`
+    - This method will be called when the user clicks `Purchase Link` button
+    - Move to external shopping mall site
+  * `clickOutfitClothDetailCancelHandler()`
+    * This method will be called when the user clicks the `Cancel` button
+    * Cloth Detail Pop-up Page will be closed
 
 - OutfitFilter
   - `Chosen label`
@@ -427,7 +430,6 @@ Design and Planning Document
     - Outfit Filter Setting Pop-up Page will be closed
     - Call api to get filtered list of outfits
     - Outfit Page (`/outfit`) will be refreshed to show filtered list of outfits
-
 
 #### Frontend Relation
 ![FrontendRelation_2](https://user-images.githubusercontent.com/50572383/198072382-c0d8ec8e-2a6f-41c9-8f09-1c343d94083c.png)
