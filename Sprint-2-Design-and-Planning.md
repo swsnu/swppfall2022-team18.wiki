@@ -187,33 +187,55 @@ Design and Planning Document
     * Add Cloth Pop-up Page (`/closet/add`) will pop up
 
 - Outfit
-  - `Title`
-    - Text data that shows user entered outfit page
+ * `Header`
   - `Outfit Preview`
     - Component `OutfitPreview`
-  - `clickAddFilterHandler()`
+  - `clickUserHaveHandler()`
+	 - This method will be called when the user clicks the `userhave` button
+  - `clickRecommendHandler()`
+	 - This method will be called when the user clicks the `recommend` button
+  - `clickFilterHandler()`
     - This method will be called when the user clicks the `Add Label Filter` button
-    - Outfit Filter Setting Pop-up Page (`/outfit/filter`) will pop up
-    
-  - `clickDeleteFilterHandler()`
-    - This method will be called when the user clicks the `Delete all Filter` button
-    - Call api to get pure list of outfits and page refreshed
-    
-  - `clickShowUserHaveHandler()`
-    - This method will be called when the user clicks the `Including My clothes` button
-    - Call api to get filtered list of outfits and page refreshed
-    
-  - `clickShowUserCanWearHandler()`
-    - This method will be called when the user clicks the `Configurable by my Closet` button
-    - Call api to get filtered list of outfits and page refreshed   
+    - `FilterModal`is poped up
+   - `clickDoneHandler()`
+	   - This method will be called when the user clicks the `Done` button in `FilterModal`
+	   - Close the `FilterModal`
+   - `clickResetHandler()`
+	   - This method will be called when the user clicks the `reset` button.
+	   - Reset the filter component and list all outfits
+   - `clickNextPageHandler()`
+	   - This method will be called when the user clicks the `next-page-button`.
+	   - Set page value to current page + 1
+   - `clickBeforePageHandler()`
+	   - This method will be called when the user clicks the `before-page-button`.
+	   - Set page value to current page - 1
+   - `clickFirstPageHandler()`
+	   - This method will be called when the user clicks the `first-page-button`.
+	   - Set page value to 1
+   - `clickOutfitImageHandler()`
+	   - This mehtod will be called when the user clicks the one of outfit images.
+	   - Navigate to `/outfit/:id/`
+   - `clickTypeDeleteButton()`
+	   - This method will be called when the user clicks the `type-filter-delete-button`
+	   - Reset type value in filter
+   - `clickColorDeleteButton()`
+	   - This method will be called when the user clicks the `color-filter-delete-button`
+	   - Reset color value in filter
+   - `clickPatternDeleteButton()`
+	   - This method will be called when the user clicks the `pattern-filter-delete-button`
+	   - Reset pattern value in filter
 
 - OutfitDetail
+ * `Header`
   - `Image`
     - Image of selected outfit
-  - `Label`
-    - Labels of clothes in outfit
-  - `Description`
+  - `OutfitInfo`
     - Description of outfit
+   - `name-label`
+	   - Description of clothes that consists the outfit
+   - `SampleModal`
+	   - Component `SampleModal`
+   - `outfit-purchase-button`
   - `clothImage`
     - Image of clothes in outfit
   - `clickOutfitClothDetailHander()`
@@ -226,12 +248,10 @@ Design and Planning Document
     * This method will be called when the user clicks the `Cancel` button
     * Cloth Detail Pop-up Page will be closed
 
-
-
 * Login
-  * `Name Input`
+  * `username-input`
     - User enters his/her Name.
-  * `PW Input`
+  * `pw-input`
     - User enters his/her Password.
   * `LoginErrorMessage`
     - "Name or password does not match".
@@ -246,7 +266,7 @@ Design and Planning Document
     - Returns true if the name and password match, and false in all other cases.
 
 * Sign Up
-  * `Name Input`
+  * `username Input`
     - User enters his/her Name.
   * `PW Input`
     - User enters his/her Password.
@@ -296,6 +316,9 @@ Design and Planning Document
   * `Outfits`
     * `OutfitPreview`
       - component of Outfits
+   - `dataFormat()`
+	   - This method will be called in the `clickWearHandler()`
+	   - Format the date data
   * `clickClosetMoreBtnHandler()`
     - This method will be called when the user clicks the `More` button in the closet preview window.
     - navigate to `Closet` page (`/closet`).
