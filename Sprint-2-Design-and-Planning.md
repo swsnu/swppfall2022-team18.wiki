@@ -447,9 +447,8 @@ Design and Planning Document
     - Connected to `clickPatternOptionHandler()` which sets pattern label.
 
 #### Frontend Relation
-![FrontendRelation_2](https://user-images.githubusercontent.com/50572383/198072382-c0d8ec8e-2a6f-41c9-8f09-1c343d94083c.png)
-![FrontendRelation_3](https://user-images.githubusercontent.com/50572383/198284639-b9111963-fe79-454d-9597-a768de871d9f.png)
 
+![frontend relation](https://user-images.githubusercontent.com/84242692/208238018-c0e44b52-18b9-49a3-b429-3db14b47cbaf.png)
 
 
 ### Backend Design
