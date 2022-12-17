@@ -13,7 +13,7 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![db 수정](https://user-images.githubusercontent.com/84242692/208232958-fd49010e-8a77-4c48-99e9-09a542c3e984.png)
+![db 수정 2](https://user-images.githubusercontent.com/84242692/208233104-515509eb-efea-4746-b260-5d1ad316053f.png)
 
 
  * User
@@ -23,7 +23,7 @@ Design and Planning Document
 
  * Closet
    * ID PK int
-   * user int FK >- User.ID
+   * User int FK >- User.ID
 
  * Outfit
    * ID PK int
@@ -31,15 +31,14 @@ Design and Planning Document
    * outfit_info varchar
    * popularity int
    * purchase_link varchar
-   * image  imageField
+   * image ImageField
    * image_link varchar
-   * sample_cloth int FK >- SampleCloth.ID
 
  * UserCloth
    * ID PK int
    * closet int FK >- Closet.ID
    * name varchar
-   * image  imageField
+   * image ImageField
    * image_link varchar
    * type varchar
    * color varchar
@@ -50,7 +49,7 @@ Design and Planning Document
  * SampleCloth
    * ID PK int
    * name varchar(200)
-   * image  imageField
+   * image ImageField
    * image_link varchar
    * type varchar
    * color varchar
