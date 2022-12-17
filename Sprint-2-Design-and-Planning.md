@@ -173,7 +173,7 @@ Design and Planning Document
 ### Frontend Design
 
 
-![frontend design](https://user-images.githubusercontent.com/84242692/198183209-c22337c3-c2d7-4d1e-8cd5-99875ae47829.png)
+![프론트 디자인 사진](https://user-images.githubusercontent.com/84242692/208233721-9acc9075-1677-4f06-b2a7-c6c90371e0ff.png)
 
 
 #### Container
