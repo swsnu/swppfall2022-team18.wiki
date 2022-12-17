@@ -13,7 +13,7 @@ Design and Planning Document
 ## Design Details
 ### Model
 
-![db 최최최최최최최최최최최최종](https://user-images.githubusercontent.com/84242692/200764155-f1003ed0-28b6-42a8-8207-08f952e14c8b.png)
+![db 수정](https://user-images.githubusercontent.com/84242692/208232958-fd49010e-8a77-4c48-99e9-09a542c3e984.png)
 
 
  * User
