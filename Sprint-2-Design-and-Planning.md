@@ -501,7 +501,7 @@ Design and Planning Document
 |user/signin/|X|Login user|X|X|
 |user/signup/|X|Signup user|X|X|
 |user/signout/|X|Logout user|X|X|
-|user/token//|Get csrf token|X|X|X|
+|user/token/|Get csrf token|X|X|X|
 
 #### Model
 | API | GET | POST | PUT | DELETE |
